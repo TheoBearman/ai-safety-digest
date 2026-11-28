@@ -1,5 +1,29 @@
 [
   {
+    "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "In a companion piece, we argue that individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work. In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search, though usually less well than classifiers trained on labeled examples, and they steer a model’s behavior about as well as trained methods. They also help an auditor find hidden behaviors in finetuned models. Finally, we find that most of the “unlearning” methods we tested appear to hide hazardous knowledge rather than remove it, and neurons help show how.",
+    "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
+    "published_date": "2026-11-28T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-11-28T17:24:15.371765+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "General-Purpose AI and the Future of Drone Autonomy in Contested Environments",
+    "authors": [],
+    "organization": "GovAI",
+    "abstract": "When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks. Policymakers should complement biosecurity measures with stronger biosafety systems.",
+    "url": "https://www.governance.ai/research-paper/general-purpose-ai-and-the-future-of-drone-autonomy-in-contested-environments",
+    "published_date": "2026-11-28T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.governance.ai/research",
+    "fetched_at": "2026-11-28T17:24:19.345532+00:00",
+    "date_precision": "month"
+  },
+  {
     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
     "authors": [
       "Kimbo Chen"
@@ -10,7 +34,7 @@
     "published_date": "2026-11-27T15:54:59+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-27T18:43:30.227739+00:00",
+    "fetched_at": "2026-11-28T17:24:13.592475+00:00",
     "date_precision": "day"
   },
   {
@@ -24,32 +48,8 @@
     "published_date": "2026-11-27T12:44:01+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-27T18:43:26.718571+00:00",
+    "fetched_at": "2026-11-28T17:24:10.536505+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "In a companion piece, we argue that individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work. In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search, though usually less well than classifiers trained on labeled examples, and they steer a model’s behavior about as well as trained methods. They also help an auditor find hidden behaviors in finetuned models. Finally, we find that most of the “unlearning” methods we tested appear to hide hazardous knowledge rather than remove it, and neurons help show how.",
-    "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
-    "published_date": "2026-11-27T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-11-27T18:43:31.993769+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "General-Purpose AI and the Future of Drone Autonomy in Contested Environments",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks. Policymakers should complement biosecurity measures with stronger biosafety systems.",
-    "url": "https://www.governance.ai/research-paper/general-purpose-ai-and-the-future-of-drone-autonomy-in-contested-environments",
-    "published_date": "2026-11-27T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-11-27T18:43:35.506714+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Evaluating Recent Model Releases on GDPx",
@@ -62,7 +62,7 @@
     "published_date": "2026-11-26T00:05:35+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-27T18:43:30.227770+00:00",
+    "fetched_at": "2026-11-28T17:24:13.592504+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +76,7 @@
     "published_date": "2026-11-24T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-11-27T18:43:29.310813+00:00",
+    "fetched_at": "2026-11-28T17:24:12.721183+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +90,7 @@
     "published_date": "2026-11-24T02:23:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-27T18:43:26.718719+00:00",
+    "fetched_at": "2026-11-28T17:24:10.536716+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +102,7 @@
     "published_date": "2026-11-24T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-27T18:43:36.775749+00:00",
+    "fetched_at": "2026-11-28T17:24:21.159424+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +116,7 @@
     "published_date": "2026-11-23T18:39:50.494000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-11-27T18:43:38.098402+00:00",
+    "fetched_at": "2026-11-28T17:24:22.771372+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +128,7 @@
     "published_date": "2026-11-23T17:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-11-27T18:43:32.335678+00:00",
+    "fetched_at": "2026-11-28T17:24:15.989521+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +140,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-11-27T18:43:34.557022+00:00",
+    "fetched_at": "2026-11-28T17:24:18.622380+00:00",
     "date_precision": "day"
   },
   {
@@ -152,7 +152,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-11-27T18:43:35.100309+00:00",
+    "fetched_at": "2026-11-28T17:24:19.032132+00:00",
     "date_precision": "day"
   },
   {
@@ -164,7 +164,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-27T18:43:36.776441+00:00",
+    "fetched_at": "2026-11-28T17:24:21.160083+00:00",
     "date_precision": "day"
   },
   {
@@ -178,35 +178,7 @@
     "published_date": "2026-11-22T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-11-27T18:43:25.562084+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Contents Overview 1 Background 2 Methodology 3 Results 4 Robustness Checks 5 Discussion 6 Acknowledgments Appendices A Difficulty Estimation and Baselining B Time Horizon Diagnostics C MCI Modelling Methodology D Limitations of IRT E MCI Robustness Checks F Estimating Lifecycle Cost for Tasks G Data Integrity and Reward Hacking H Changes in Capability Growth Rates I Inference Scaling J Swarm Experiments K Al Zimmermann's Programming Contests L Budget NanoGPT M Making METR tasks N Earthborne Rangers and Continual Learning O Qualitative and External Evidence on Models’ Strengths and Limitations Overview This post presents evidence from our capability evaluations of public models relevant to AI R&amp;D acceleration, up to Opus 5.5 and GPT-6 Astra. We remain significantly uncertain about central questions, including (1) what capabilities are in practice necessary for drastic acceleration, and (2) how quickly relevant model capabilities are improving.",
-    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-    "published_date": "2026-11-20T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-11-27T18:43:29.312852+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-    "url": "https://openai.com/index/introducing-medchembench",
-    "published_date": "2026-11-20T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-11-27T18:43:25.562170+00:00",
+    "fetched_at": "2026-11-28T17:24:09.232870+00:00",
     "date_precision": "day"
   }
 ]
