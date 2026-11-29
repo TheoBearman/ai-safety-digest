@@ -5,10 +5,34 @@
     "organization": "Anthropic",
     "abstract": "In a companion piece, we argue that individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work. In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search, though usually less well than classifiers trained on labeled examples, and they steer a model’s behavior about as well as trained methods. They also help an auditor find hidden behaviors in finetuned models. Finally, we find that most of the “unlearning” methods we tested appear to hide hazardous knowledge rather than remove it, and neurons help show how.",
     "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
-    "published_date": "2026-11-28T00:00:00+00:00",
+    "published_date": "2026-11-29T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-11-28T17:24:15.371765+00:00",
+    "fetched_at": "2026-11-29T17:28:04.831872+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Data Availability for Artificial Intelligence and Engineering Biology",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Artificial intelligence holds great promise for potential applications in biotechnology. However, advancements in AI for biology require a large volume of high-quality, well-annotated biological data. This report uses two case studies to evaluate biological databases, identifying their strengths and weaknesses for training AI systems, categorizing data challenges, and making recommendations to policymakers who wish to address them.",
+    "url": "https://cset.georgetown.edu/publication/data-availability-for-artificial-intelligence-and-engineering-biology/",
+    "published_date": "2026-11-29T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-11-29T17:28:09.227107+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "The Cyber Shortage Paradox",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Persistent cybersecurity job vacancies have fueled concerns about a nationwide talent shortage, but does the evidence support that conclusion? This report explores and challenges conventional assumptions about cybersecurity workforce scarcity, finding that while hiring demand remains elevated, wages and worker mobility do not exhibit the patterns expected of a widespread labor shortage. Instead, hiring challenges are concentrated within specific occupations, industries, and geographic regions, suggesting that structural mismatches—not simply an insufficient supply of workers—may be driving persistent vacancies.",
+    "url": "https://cset.georgetown.edu/publication/the-cyber-shortage-paradox/",
+    "published_date": "2026-11-29T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-11-29T17:28:09.227479+00:00",
     "date_precision": "month"
   },
   {
@@ -17,10 +41,10 @@
     "organization": "GovAI",
     "abstract": "When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks. Policymakers should complement biosecurity measures with stronger biosafety systems.",
     "url": "https://www.governance.ai/research-paper/general-purpose-ai-and-the-future-of-drone-autonomy-in-contested-environments",
-    "published_date": "2026-11-28T00:00:00+00:00",
+    "published_date": "2026-11-29T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-11-28T17:24:19.345532+00:00",
+    "fetched_at": "2026-11-29T17:28:09.420282+00:00",
     "date_precision": "month"
   },
   {
@@ -34,7 +58,7 @@
     "published_date": "2026-11-27T15:54:59+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-28T17:24:13.592475+00:00",
+    "fetched_at": "2026-11-29T17:28:02.768289+00:00",
     "date_precision": "day"
   },
   {
@@ -48,7 +72,7 @@
     "published_date": "2026-11-27T12:44:01+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-28T17:24:10.536505+00:00",
+    "fetched_at": "2026-11-29T17:27:59.651366+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +86,7 @@
     "published_date": "2026-11-26T00:05:35+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-28T17:24:13.592504+00:00",
+    "fetched_at": "2026-11-29T17:28:02.768312+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +100,7 @@
     "published_date": "2026-11-24T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-11-28T17:24:12.721183+00:00",
+    "fetched_at": "2026-11-29T17:28:01.826614+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +114,7 @@
     "published_date": "2026-11-24T02:23:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-28T17:24:10.536716+00:00",
+    "fetched_at": "2026-11-29T17:27:59.651513+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +126,7 @@
     "published_date": "2026-11-24T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-28T17:24:21.159424+00:00",
+    "fetched_at": "2026-11-29T17:28:11.981844+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +140,7 @@
     "published_date": "2026-11-23T18:39:50.494000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-11-28T17:24:22.771372+00:00",
+    "fetched_at": "2026-11-29T17:28:13.453170+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +152,7 @@
     "published_date": "2026-11-23T17:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-11-28T17:24:15.989521+00:00",
+    "fetched_at": "2026-11-29T17:28:05.317922+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +164,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-11-28T17:24:18.622380+00:00",
+    "fetched_at": "2026-11-29T17:28:08.498074+00:00",
     "date_precision": "day"
   },
   {
@@ -152,7 +176,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-11-28T17:24:19.032132+00:00",
+    "fetched_at": "2026-11-29T17:28:08.919232+00:00",
     "date_precision": "day"
   },
   {
@@ -164,7 +188,7 @@
     "published_date": "2026-11-23T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-28T17:24:21.160083+00:00",
+    "fetched_at": "2026-11-29T17:28:11.982405+00:00",
     "date_precision": "day"
   },
   {
@@ -178,7 +202,7 @@
     "published_date": "2026-11-22T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-11-28T17:24:09.232870+00:00",
+    "fetched_at": "2026-11-29T17:27:58.340684+00:00",
     "date_precision": "day"
   }
 ]
