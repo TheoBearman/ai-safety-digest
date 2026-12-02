@@ -1,8 +1,60 @@
 [
   {
+    "title": "“Preventing AI research sabotage will be very hard” by Keshav",
+    "authors": [
+      "Redwood Research Blog"
+    ],
+    "organization": "Redwood Research",
+    "abstract": "As AI models become more capable, they will automate more and more of our safety research. Some kinds of misaligned models would want to sabotage that research, since it could catch their misalignment or help us align their successors. Assuming that deliberate saboteur AIs like this emerge, would we catch them? If we can’t, automated researchers could slow down safety progress without us noticing, and we might end up building egregiously misaligned superintelligent AI capable of taking over. This problem isn’t purely hypothetical. OpenAI found that its most powerful model, GPT-6 Astra, underperformed on AI safety research relative to capabilities research. While this behavior was probably not a strategic play by a scheming model—OpenAI hypothesizes it may have developed from harmlessness training—it's evidence that sabotage-like behavior can emerge and slip past monitoring systems. So model developers need a solid plan for catching and preventing research sabotage.",
+    "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
+    "published_date": "2026-12-02T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://feeds.type3.audio/redwood-research.rss",
+    "fetched_at": "2026-12-02T06:36:22.542065+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Takeaways from practicing incident investigation",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "1. Summary METR has recently started investigating incidents at frontier AI companies. To practice conducting these investigations in a low-stakes setting, we at the model behavior team 1 decided to investigate some of our own runs in which we observed unusual agent behavior. We think this taught us some valuable lessons about how to run evaluations and investigate incidents. Our main takeaways are the following: Many evaluation harnesses let an agent’s code use the harness’s own model access. Two widely-used evaluation harnesses (namely, Harbor and Inspect ’s Agent Bridge ) allow agents to call models by using the harness’s own model access. Cross-referencing transcripts with network logs lets us be confident about what agents did. Taking this investigation seriously meant we wanted to make sure that we didn’t miss anything important about the agents’ actions.",
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+    "published_date": "2026-12-01T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-02T06:36:25.811748+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+    "authors": [],
+    "organization": "UK AISI",
+    "abstract": "We share results from our hardest cyber range test yet, their implications and what they mean for measuring AI cyber capabilities",
+    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "published_date": "2026-12-01T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.aisi.gov.uk/work",
+    "fetched_at": "2026-12-02T06:36:31.236105+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Looped models can self-correct",
+    "authors": [],
+    "organization": "MATS",
+    "abstract": "Looped models can self-correct TL;DR: Looped models run a block of layers multiple times for each token. Can later loops undo an intervention made early on? We find that they can. Sometimes, almost completely. For example, NVIDIA's Dory model has a refusal rate of 92.1% on a standard harmful prompts benchmark. Erasing the refusal direction in both of its usual loops cuts that down to 10.4%. But two extra loops with the edit switched off brings refusal back to 91.0%. In Qwen, our non-looped control, an edit in the middle still influences the output after all layers are processed. We demonstrate this self-correction phenomenon across four looped models (Ouro, Nanbeige, Dory and Inkling). Lastly, we close by proposing two new threat models. Future models with more advanced versions of this capability could make monitoring more difficult and undo safety control interventions.",
+    "url": "https://www.matsprogram.org/research/looped-models-can-self-correct",
+    "published_date": "2026-12-01T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.matsprogram.org/research",
+    "fetched_at": "2026-12-02T06:36:34.203601+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
     "authors": [
-      "Ayush Gupta, Hima Varshini Surisetty Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan"
+      "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan"
     ],
     "organization": "Microsoft Research",
     "abstract": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
@@ -10,7 +62,7 @@
     "published_date": "2026-11-30T17:00:54+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-11-30T22:03:19.255461+00:00",
+    "fetched_at": "2026-12-02T06:36:20.971353+00:00",
     "date_precision": "day"
   },
   {
@@ -24,44 +76,8 @@
     "published_date": "2026-11-30T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-11-30T22:03:24.097241+00:00",
+    "fetched_at": "2026-12-02T06:36:25.811979+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "In a companion piece, we argue that individual neurons in language models are easier to interpret than earlier work has assumed. Here we see whether they could be useful for safety work. In open-weight models, we select neurons by what makes them fire and what they contribute to a model’s output. These neurons generally detect harmful text better than keyword or similarity search, though usually less well than classifiers trained on labeled examples, and they steer a model’s behavior about as well as trained methods. They also help an auditor find hidden behaviors in finetuned models. Finally, we find that most of the “unlearning” methods we tested appear to hide hazardous knowledge rather than remove it, and neurons help show how.",
-    "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
-    "published_date": "2026-11-30T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-11-30T22:03:26.594280+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "The PLA’s Push for Military Robotics",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Drawing on over 2,000 open-source procurement documents published between October 2022 and December 2025, this report examines how the People’s Liberation Army is pursuing robotics across the ground, maritime, and space domains. These include quadruped renaissance robots and ordnance disposal systems, as well as undersea platforms and satellite manipulation devices. The data reveals a military experimenting with still maturing, mostly human-controlled systems. Sensors, navigation, and software will likely matter as much as hardware for Beijing’s military robotics ambitions.",
-    "url": "https://cset.georgetown.edu/publication/the-plas-push-for-military-robotics/",
-    "published_date": "2026-11-30T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-11-30T22:03:30.276807+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "General-Purpose AI and the Future of Drone Autonomy in Contested Environments",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks. Policymakers should complement biosecurity measures with stronger biosafety systems.",
-    "url": "https://www.governance.ai/research-paper/general-purpose-ai-and-the-future-of-drone-autonomy-in-contested-environments",
-    "published_date": "2026-11-30T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-11-30T22:03:30.552836+00:00",
-    "date_precision": "month"
   },
   {
     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
@@ -74,7 +90,7 @@
     "published_date": "2026-11-27T15:54:59+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-30T22:03:24.987702+00:00",
+    "fetched_at": "2026-12-02T06:36:26.717632+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +104,7 @@
     "published_date": "2026-11-27T12:44:01+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-30T22:03:21.437083+00:00",
+    "fetched_at": "2026-12-02T06:36:23.090527+00:00",
     "date_precision": "day"
   },
   {
@@ -102,109 +118,19 @@
     "published_date": "2026-11-26T00:05:35+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-11-30T22:03:24.987725+00:00",
+    "fetched_at": "2026-12-02T06:36:26.717655+00:00",
     "date_precision": "day"
   },
   {
-    "title": "Interpreting a recent acceleration in pretraining loss",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "OpenAI recently published the base-model log-perplexity of 13 models it has trained since GPT-3.5, measured on a fixed held-out dataset sourced from its own codebase. It shows a very striking acceleration in pretraining loss: since early 2026, it has been falling about seven times faster than it was from 2022 through 2025. If the current pace holds, OpenAI would cover the drop in log-perplexity from GPT-3.5 to GPT-4.1, which took three years, in about six and a half months. This acceleration is even more striking because progress in loss should get harder over time: text is never perfectly predictable, so the loss can’t fall below some floor, and gains typically become smaller as models approach it.",
-    "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
-    "published_date": "2026-11-24T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-11-30T22:03:24.097359+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Comparing AI R&D compute caps and deployment lags",
-    "authors": [
-      "elifland"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "I’m publishing this a bit rougher than usual because it’s very pertinent to Evan Hubinger’s recent shortform , which advocates for blocking internal deployment as a pacing mechanism over compute reallocation (he mostly discusses it in the context of a risk-assessment-based regime, while this post discusses the policies standalone). (see my response to Evan which also summarizes this post.) I compare 2 classes of policies: AI R&amp;D compute cap : A cap on the percentage of compute used for capabilities R&amp;D, as proposed at pacing-ai.com . Deployment lags/freezes: An X-month lag means that you have to use models X months old for AI R&amp;D (or, AIs at most as capable as the AIs you trained X months ago). [1] A freeze means you pick a capability level above which you can’t use models to do AI R&amp;D. I sometimes separate out internal-only lags/freezes from internal+external (“uniform”) ones.",
-    "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
-    "published_date": "2026-11-24T02:23:44+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-11-30T22:03:21.437233+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "The Accountable Agents Framework (AAF)",
+    "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
     "authors": [],
     "organization": "MATS",
-    "abstract": "The Accountable Agents Framework (AAF) AI agents are becoming ubiquitous online, but there is no reliable way to identify who is responsible for their actions. This creates an accountability gap and increases hesitation around agent adoption in the economy and society. To help address this challenge, we introduce the Accountable Agents Framework (AAF), a protocol-agnostic framework that uses privacy-preserving IDs to link agents to their principals, such as a legal person. Directories verify principals’ identities and issue IDs, allowing agents to make verifiable claims about themselves as they transact. IDs are pseudonymous, revealing nothing about agents on their own, but if an agent causes harm, directories can deanonymize its principal according to an established process. Services can then more safely engage in transactions with agents that present a verified ID, since harm caused by such agents can be more reliably traced back to their principal.",
-    "url": "https://www.matsprogram.org/research/the-accountable-agents-framework-aaf",
-    "published_date": "2026-11-24T00:00:00+00:00",
+    "abstract": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that stateful classifiers are more robust to leading iterative jailbreak attacks, reducing the attack success rate (ASR) of Boundary Point Jailbreaking (BPJ) from 77% to 0% and of Prompt Automatic Iterative Refinement (PAIR) from 80% to 9%. We then introduce three attacks that target different goals of stateful defences and show that these attacks reach up to 100% ASR against implementations of stateful classifiers. Our results suggest that stateful classifiers are a promising approach to defend against iterative jailbreaking, but that attackers can adapt to target them.",
+    "url": "https://www.matsprogram.org/research/clustering-based-stateful-defences-won-t-prevent-iterative-jailbreaking",
+    "published_date": "2026-11-25T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-30T22:03:32.056103+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Everyone in AI safety gets FOMO",
-    "authors": [
-      "David Africa"
-    ],
-    "organization": "LessWrong",
-    "abstract": "Research from LessWrong titled 'Everyone in AI safety gets FOMO'. Published 2026-11-23. Authors: David Africa.",
-    "url": "https://www.lesswrong.com/posts/4eXof4KR6d4edmcJ2/everyone-in-ai-safety-gets-fomo",
-    "published_date": "2026-11-23T18:39:50.494000+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-11-30T22:03:33.169727+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "authors": [],
-    "organization": "Google DeepMind",
-    "abstract": "Research from Google DeepMind titled 'Finding faster quantum algorithms with agents and formal verification'. Published 2026-11-23.",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "published_date": "2026-11-23T17:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-11-30T22:03:27.002352+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Attack policy selection can make monitor evaluations misleading",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "Our case study reveals how one component of evaluations can undermine claims that monitors are reliable",
-    "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
-    "published_date": "2026-11-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-11-30T22:03:29.210452+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Problematic Generative AI Use: The Next Frontier of Problematic Usage of the Internet",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Nov 23, 2026 The authors discuss problematic use of generative artificial intelligence as an emerging extension of problematic usage of the internet.",
-    "url": "https://www.rand.org/pubs/external_publications/EP71517.html",
-    "published_date": "2026-11-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-11-30T22:03:30.101731+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters Technical governance of AI models will soon require them to reason over and follow thousands of rules from different jurisdictions. However, as we show in this work, presenting an entire ruleset to a judge model---rather than asking it to judge one rule at a time---changes the way the model interprets the requirements, making it reach conclusions that conflict with its rule-by-rule judgments. We call this challenge multi-rule inconsistency and find that models are more lenient when judging rules embedded within the full ruleset than when judging rules separately. For example, we find that when a safety-critical rule prohibiting a model from pursuing objectives other than those it was given appears in a larger ruleset, all tested judge models are less likely to deem it violated.",
-    "url": "https://www.matsprogram.org/research/aligning-judge-models-to-be-logically-consistent-multi-rule-interpreters",
-    "published_date": "2026-11-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-11-30T22:03:32.056762+00:00",
+    "fetched_at": "2026-12-02T06:36:34.204188+00:00",
     "date_precision": "day"
   }
 ]
