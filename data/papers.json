@@ -1,5 +1,19 @@
 [
   {
+    "title": "The demand for frontier intelligence",
+    "authors": [
+      "OpenAI News"
+    ],
+    "organization": "OpenAI",
+    "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "published_date": "2026-12-02T20:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://openai.com/news/rss.xml",
+    "fetched_at": "2026-12-03T11:01:12.963960+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "“Preventing AI research sabotage will be very hard” by Keshav",
     "authors": [
       "Redwood Research Blog"
@@ -10,7 +24,31 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-02T06:36:22.542065+00:00",
+    "fetched_at": "2026-12-03T11:01:13.583007+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Technical primer: The monitorability of frontier AI systems",
+    "authors": [],
+    "organization": "UK AISI",
+    "abstract": "An introduction to AI monitorability: how we oversee what AI systems are doing, the challenges, and how best practice can help.",
+    "url": "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems",
+    "published_date": "2026-12-02T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.aisi.gov.uk/work",
+    "fetched_at": "2026-12-03T11:01:20.015448+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "How AI systems are becoming harder to monitor",
+    "authors": [],
+    "organization": "UK AISI",
+    "abstract": "Our pre-deployment testing indicates that several of the properties that make AI systems monitorable are weakening. We set out what we’ve found, what others are reporting, and what it means for oversight.",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "published_date": "2026-12-02T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.aisi.gov.uk/work",
+    "fetched_at": "2026-12-03T11:01:20.015688+00:00",
     "date_precision": "day"
   },
   {
@@ -24,7 +62,7 @@
     "published_date": "2026-12-01T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-02T06:36:25.811748+00:00",
+    "fetched_at": "2026-12-03T11:01:15.053115+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +74,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-02T06:36:31.236105+00:00",
+    "fetched_at": "2026-12-03T11:01:20.015924+00:00",
     "date_precision": "day"
   },
   {
@@ -48,7 +86,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-02T06:36:34.203601+00:00",
+    "fetched_at": "2026-12-03T11:01:22.211820+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +100,7 @@
     "published_date": "2026-11-30T17:00:54+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-02T06:36:20.971353+00:00",
+    "fetched_at": "2026-12-03T11:01:12.372588+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +114,7 @@
     "published_date": "2026-11-30T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-02T06:36:25.811979+00:00",
+    "fetched_at": "2026-12-03T11:01:15.053262+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +128,7 @@
     "published_date": "2026-11-27T15:54:59+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-02T06:36:26.717632+00:00",
+    "fetched_at": "2026-12-03T11:01:15.696060+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +142,7 @@
     "published_date": "2026-11-27T12:44:01+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-02T06:36:23.090527+00:00",
+    "fetched_at": "2026-12-03T11:01:13.882410+00:00",
     "date_precision": "day"
   },
   {
@@ -118,19 +156,7 @@
     "published_date": "2026-11-26T00:05:35+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-02T06:36:26.717655+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that stateful classifiers are more robust to leading iterative jailbreak attacks, reducing the attack success rate (ASR) of Boundary Point Jailbreaking (BPJ) from 77% to 0% and of Prompt Automatic Iterative Refinement (PAIR) from 80% to 9%. We then introduce three attacks that target different goals of stateful defences and show that these attacks reach up to 100% ASR against implementations of stateful classifiers. Our results suggest that stateful classifiers are a promising approach to defend against iterative jailbreaking, but that attackers can adapt to target them.",
-    "url": "https://www.matsprogram.org/research/clustering-based-stateful-defences-won-t-prevent-iterative-jailbreaking",
-    "published_date": "2026-11-25T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-02T06:36:34.204188+00:00",
+    "fetched_at": "2026-12-03T11:01:15.696073+00:00",
     "date_precision": "day"
   }
 ]
