@@ -1,5 +1,59 @@
 [
   {
+    "title": "My AGI safety research: 2026 review, ’27 plans",
+    "authors": [
+      "Steven Byrnes"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].” ELEANOR: “[Robustly positive AI x-risk interventions] are real.” JASON: “That’s the spirit, Eleanor. They’re real to me too.” –After a The Good Place meme by @Linch 1. Background &amp; threat model (copied from last year, with minor updates) The main threat model I’m working to address is the same as it’s been since I was hobby-blogging about AGI safety in 2019.",
+    "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+    "published_date": "2026-12-04T15:11:24+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-04T17:46:00.169921+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "On cumulative squared error for mechanistic estimators",
+    "authors": [],
+    "organization": "ARC",
+    "abstract": "This short note is to report some positive and negative results about a conjectured strengthening of ARC's matching sampling principle. Our matching sampling principle states that for any computational process that…»",
+    "url": "https://www.alignment.org/blog/on-cumulative-squared-error-for-mechanistic-estimators/",
+    "published_date": "2026-12-04T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.alignment.org/blog/",
+    "fetched_at": "2026-12-04T17:46:06.276813+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "authors": [
+      "Teun van der Weij"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions. TL;DR. Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change.",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+    "published_date": "2026-12-03T16:57:23+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-04T17:46:00.173561+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Toward a science of RL dynamics",
+    "authors": [
+      "Teun van der Weij"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we describe a specific direction we pursued. Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and will they remain successful post- RSI ? Answering these questions requires understanding RL dynamics , that is, how traits (which include behaviors and cognitive patterns) of AI systems change during RL runs. So far, RL dynamics has been predominantly studied empirically ( Apollo Research, 2026 ; Anthropic, 2025 ; Schoen &amp; Nitishinskaya, 2026 ; Pan et al., 2022 ).",
+    "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+    "published_date": "2026-12-03T16:46:24+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-04T17:46:00.173714+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "The demand for frontier intelligence",
     "authors": [
       "OpenAI News"
@@ -10,7 +64,7 @@
     "published_date": "2026-12-02T20:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-03T11:01:12.963960+00:00",
+    "fetched_at": "2026-12-04T17:45:58.019531+00:00",
     "date_precision": "day"
   },
   {
@@ -24,7 +78,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-03T11:01:13.583007+00:00",
+    "fetched_at": "2026-12-04T17:45:58.623071+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +90,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-03T11:01:20.015448+00:00",
+    "fetched_at": "2026-12-04T17:46:08.131070+00:00",
     "date_precision": "day"
   },
   {
@@ -48,7 +102,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-03T11:01:20.015688+00:00",
+    "fetched_at": "2026-12-04T17:46:08.131496+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +116,7 @@
     "published_date": "2026-12-01T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-03T11:01:15.053115+00:00",
+    "fetched_at": "2026-12-04T17:46:01.745409+00:00",
     "date_precision": "day"
   },
   {
@@ -74,7 +128,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-03T11:01:20.015924+00:00",
+    "fetched_at": "2026-12-04T17:46:08.131894+00:00",
     "date_precision": "day"
   },
   {
@@ -86,7 +140,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-03T11:01:22.211820+00:00",
+    "fetched_at": "2026-12-04T17:46:11.834067+00:00",
     "date_precision": "day"
   },
   {
@@ -100,7 +154,7 @@
     "published_date": "2026-11-30T17:00:54+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-03T11:01:12.372588+00:00",
+    "fetched_at": "2026-12-04T17:45:57.394999+00:00",
     "date_precision": "day"
   },
   {
@@ -114,7 +168,7 @@
     "published_date": "2026-11-30T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-03T11:01:15.053262+00:00",
+    "fetched_at": "2026-12-04T17:46:01.745593+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +182,7 @@
     "published_date": "2026-11-27T15:54:59+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-03T11:01:15.696060+00:00",
+    "fetched_at": "2026-12-04T17:46:02.391792+00:00",
     "date_precision": "day"
   },
   {
@@ -142,21 +196,7 @@
     "published_date": "2026-11-27T12:44:01+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-03T11:01:13.882410+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Evaluating Recent Model Releases on GDPx",
-    "authors": [
-      "Max Kan"
-    ],
-    "organization": "SemiAnalysis",
-    "abstract": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
-    "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
-    "published_date": "2026-11-26T00:05:35+00:00",
-    "source_type": "rss",
-    "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-03T11:01:15.696073+00:00",
+    "fetched_at": "2026-12-04T17:46:00.173836+00:00",
     "date_precision": "day"
   }
 ]
