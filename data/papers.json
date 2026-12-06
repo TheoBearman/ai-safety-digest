@@ -1,5 +1,31 @@
 [
   {
+    "title": "Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning",
+    "authors": [],
+    "organization": "MATS",
+    "abstract": "Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning Large language models can have hidden propensities: behaviours that arise only in rare contexts. These hidden propensities pose a challenge to alignment audits, which seek to uncover problematic model behaviour but are limited in scope to scenarios anticipated by the auditor. To address this challenge, we explore limited-parameter finetuning (LPF) on examples of a target behaviour. While training 3–15% of model parameters, LPF reveals whether the model has a hidden propensity, even when standard behavioural evaluations cannot. LPF succeeds on a suite of model organisms with hidden propensities (8B-14B parameters), and also surfaces naturally occurring hidden propensities in open-weight models (27-32B parameters). LPF can thus distinguish between behaviourally equivalent models, even without knowing the context in which the propensity surfaces. LPF provides a novel affordance that may be useful for auditing frontier AI models.",
+    "url": "https://www.matsprogram.org/research/uncovering-hidden-propensities-in-language-models-via-limited-parameter-finetuning",
+    "published_date": "2026-12-07T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.matsprogram.org/research",
+    "fetched_at": "2026-12-06T17:41:45.034008+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not. In short, we think that models also differ in their ability to effectively use multiple output tokens, and that improvements in this ability can drive progress on benchmarks, even whilst base-model log-perplexity changes little. We think that OpenAI models have historically differed in the balance of these two factors over time, and that this, combined with ECI and MCI allowing flexible output token use, is a possible explanation for the trend break discrepancy. 1 2 Base model log-perplexity seems likely to be at least somewhat correlated with various aspects of intelligence.",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+    "published_date": "2026-12-05T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-06T17:41:38.215522+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "authors": [
       "Anthropic News"
@@ -10,7 +36,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-05T17:48:00.280304+00:00",
+    "fetched_at": "2026-12-06T17:41:32.225483+00:00",
     "date_precision": "day"
   },
   {
@@ -22,7 +48,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-05T17:48:10.311571+00:00",
+    "fetched_at": "2026-12-06T17:41:45.035379+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +62,7 @@
     "published_date": "2026-12-04T22:19:30+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-05T17:48:05.451592+00:00",
+    "fetched_at": "2026-12-06T17:41:38.996888+00:00",
     "date_precision": "day"
   },
   {
@@ -50,7 +76,7 @@
     "published_date": "2026-12-04T15:11:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-05T17:48:02.616907+00:00",
+    "fetched_at": "2026-12-06T17:41:36.022791+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +88,7 @@
     "published_date": "2026-12-04T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-05T17:48:07.754689+00:00",
+    "fetched_at": "2026-12-06T17:41:41.788644+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +102,7 @@
     "published_date": "2026-12-03T16:57:23+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-05T17:48:02.619922+00:00",
+    "fetched_at": "2026-12-06T17:41:36.026269+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +116,7 @@
     "published_date": "2026-12-03T16:46:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-05T17:48:02.620056+00:00",
+    "fetched_at": "2026-12-06T17:41:36.026426+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +130,7 @@
     "published_date": "2026-12-02T20:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-05T17:48:00.801572+00:00",
+    "fetched_at": "2026-12-06T17:41:32.960231+00:00",
     "date_precision": "day"
   },
   {
@@ -118,7 +144,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-05T17:48:01.195351+00:00",
+    "fetched_at": "2026-12-06T17:41:33.680767+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +156,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-05T17:48:08.491266+00:00",
+    "fetched_at": "2026-12-06T17:41:43.062469+00:00",
     "date_precision": "day"
   },
   {
@@ -142,7 +168,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-05T17:48:08.491593+00:00",
+    "fetched_at": "2026-12-06T17:41:43.063017+00:00",
     "date_precision": "day"
   },
   {
@@ -156,7 +182,7 @@
     "published_date": "2026-12-01T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-05T17:48:04.604150+00:00",
+    "fetched_at": "2026-12-06T17:41:38.215900+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +194,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-05T17:48:08.491950+00:00",
+    "fetched_at": "2026-12-06T17:41:43.063540+00:00",
     "date_precision": "day"
   },
   {
@@ -180,7 +206,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-05T17:48:10.312372+00:00",
+    "fetched_at": "2026-12-06T17:41:45.036618+00:00",
     "date_precision": "day"
   },
   {
@@ -194,21 +220,7 @@
     "published_date": "2026-11-30T17:00:54+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-05T17:48:00.186280+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
-    "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-    "published_date": "2026-11-30T13:32:04+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-05T17:48:05.016362+00:00",
+    "fetched_at": "2026-12-06T17:41:32.080607+00:00",
     "date_precision": "day"
   },
   {
@@ -222,7 +234,7 @@
     "published_date": "2026-11-30T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-05T17:48:04.604328+00:00",
+    "fetched_at": "2026-12-06T17:41:38.216113+00:00",
     "date_precision": "day"
   }
 ]
