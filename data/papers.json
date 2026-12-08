@@ -1,5 +1,29 @@
 [
   {
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "authors": [],
+    "organization": "UK AISI",
+    "abstract": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "published_date": "2026-12-08T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.aisi.gov.uk/work",
+    "fetched_at": "2026-12-08T21:11:13.073826+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Research Dec 8, 2026 Using an “if-then” framework, the authors explore artificial intelligence–enabled biological tools’ hazardous capabilities and their risk thresholds, mapping these capabilities to associated policy responses, and recommending risk mitigations.",
+    "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
+    "published_date": "2026-12-08T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-08T21:11:14.089724+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning",
     "authors": [],
     "organization": "MATS",
@@ -8,7 +32,7 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-07T22:33:58.986795+00:00",
+    "fetched_at": "2026-12-08T21:11:15.972660+00:00",
     "date_precision": "day"
   },
   {
@@ -22,7 +46,7 @@
     "published_date": "2026-12-05T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:51.780433+00:00",
+    "fetched_at": "2026-12-08T21:11:07.252063+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +60,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-07T22:33:47.121605+00:00",
+    "fetched_at": "2026-12-08T21:11:00.627550+00:00",
     "date_precision": "day"
   },
   {
@@ -48,7 +72,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-07T22:33:58.987806+00:00",
+    "fetched_at": "2026-12-08T21:11:15.974056+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +86,7 @@
     "published_date": "2026-12-04T22:19:30+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-07T22:33:52.364497+00:00",
+    "fetched_at": "2026-12-08T21:11:08.052805+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +100,7 @@
     "published_date": "2026-12-04T15:11:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:50.206614+00:00",
+    "fetched_at": "2026-12-08T21:11:04.445923+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +112,7 @@
     "published_date": "2026-12-04T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-07T22:33:55.321510+00:00",
+    "fetched_at": "2026-12-08T21:11:11.183471+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +126,7 @@
     "published_date": "2026-12-03T16:57:23+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:50.210213+00:00",
+    "fetched_at": "2026-12-08T21:11:04.450480+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +140,7 @@
     "published_date": "2026-12-03T16:46:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:50.210352+00:00",
+    "fetched_at": "2026-12-08T21:11:04.450653+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +154,7 @@
     "published_date": "2026-12-02T20:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-07T22:33:47.629693+00:00",
+    "fetched_at": "2026-12-08T21:11:01.370974+00:00",
     "date_precision": "day"
   },
   {
@@ -144,7 +168,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-07T22:33:48.555934+00:00",
+    "fetched_at": "2026-12-08T21:11:02.178600+00:00",
     "date_precision": "day"
   },
   {
@@ -156,7 +180,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-07T22:33:56.559221+00:00",
+    "fetched_at": "2026-12-08T21:11:13.074890+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +192,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-07T22:33:56.559552+00:00",
+    "fetched_at": "2026-12-08T21:11:13.075400+00:00",
     "date_precision": "day"
   },
   {
@@ -182,7 +206,7 @@
     "published_date": "2026-12-01T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:51.780756+00:00",
+    "fetched_at": "2026-12-08T21:11:07.252449+00:00",
     "date_precision": "day"
   },
   {
@@ -194,7 +218,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-07T22:33:56.559907+00:00",
+    "fetched_at": "2026-12-08T21:11:13.075933+00:00",
     "date_precision": "day"
   },
   {
@@ -206,35 +230,7 @@
     "published_date": "2026-12-01T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-07T22:33:58.988677+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-    "authors": [
-      "Ayush Gupta, Hima Varshini Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan"
-    ],
-    "organization": "Microsoft Research",
-    "abstract": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
-    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-    "published_date": "2026-11-30T17:00:54+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-07T22:33:47.018919+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Measuring AI Uplift on a Fixed Research Task",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Summary We piloted a method for measuring researcher uplift by randomly assigning participants to different AI models while they all work on the same fixed task. In this pilot, participants used either Fable 5 or Opus 4.6 and had eight hours of active human time to optimize the runtime of a fine-tuning script. We find that hybrid (human + AI) runs with Fable 5 reached Opus 4.6’s eight-hour performance after roughly 4.4 hours of active human work (1.8x speed-up, 95% CI: 0.98–3.7x) and produced scripts with roughly half the runtime after eight hours (2.0x runtime improvement, 95% CI: 0.97–4.5x), though neither difference was statistically significant given our small sample. Comparing hybrid runs with autonomous (AI-only) agents, we find that autonomous agents do better at low expenditure budgets, while hybrid runs become more competitive as spending increases.",
-    "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-    "published_date": "2026-11-30T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-07T22:33:51.780933+00:00",
+    "fetched_at": "2026-12-08T21:11:15.975268+00:00",
     "date_precision": "day"
   }
 ]
