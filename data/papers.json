@@ -1,5 +1,41 @@
 [
   {
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-09T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-09T23:55:16.697907+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "authors": [],
+    "organization": "Apollo Research",
+    "abstract": "09 December 2026 Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them.",
+    "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+    "published_date": "2026-12-09T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.apolloresearch.ai/blog",
+    "fetched_at": "2026-12-09T23:55:17.547092+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Where Will Tax Revenue Come from If AI Replaces Workers?",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Podcast Dec 9, 2026 Duration39:17 Since payroll and income taxes supply about two-thirds of federal revenue, AI-driven job losses could shrink government coffers. How might tax code changes help?",
+    "url": "https://www.rand.org/pubs/podcasts/policy-minded/2026/where-will-tax-revenue-come-from-if-ai-replaces-workers.html",
+    "published_date": "2026-12-09T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-09T23:55:19.469296+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "authors": [],
     "organization": "UK AISI",
@@ -8,7 +44,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-08T21:11:13.073826+00:00",
+    "fetched_at": "2026-12-09T23:55:18.945738+00:00",
     "date_precision": "day"
   },
   {
@@ -20,7 +56,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-08T21:11:14.089724+00:00",
+    "fetched_at": "2026-12-09T23:55:19.469541+00:00",
     "date_precision": "day"
   },
   {
@@ -32,7 +68,19 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-08T21:11:15.972660+00:00",
+    "fetched_at": "2026-12-09T23:55:21.040551+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+    "authors": [],
+    "organization": "MATS",
+    "abstract": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood. This gap matters as safety evaluations typically assess models in an evaluation-specific harness that can differ substantially from those used in deployment. We evaluate four models using three open-source harnesses plus the model-specific vendor CLIs across five agent safety settings. We observe harness changes that shift safety-relevant behavior rates by at least 10 percentage points relative to the same model's reference harness. Such cases span all five evaluations and all four models, with differences up to 46 percentage points in fraud concealment. Harness effects vary: a harness that increases safe behavior on one model may reduce it on another. Component ablations show that prompt and tool effects depend on the model and task.",
+    "url": "https://www.matsprogram.org/research/more-than-just-a-model-evaluating-the-effect-of-agent-harnesses-on-safety",
+    "published_date": "2026-12-06T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.matsprogram.org/research",
+    "fetched_at": "2026-12-09T23:55:21.041767+00:00",
     "date_precision": "day"
   },
   {
@@ -46,7 +94,7 @@
     "published_date": "2026-12-05T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-08T21:11:07.252063+00:00",
+    "fetched_at": "2026-12-09T23:55:14.212193+00:00",
     "date_precision": "day"
   },
   {
@@ -60,7 +108,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-08T21:11:00.627550+00:00",
+    "fetched_at": "2026-12-09T23:55:08.599680+00:00",
     "date_precision": "day"
   },
   {
@@ -72,7 +120,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-08T21:11:15.974056+00:00",
+    "fetched_at": "2026-12-09T23:55:21.042514+00:00",
     "date_precision": "day"
   },
   {
@@ -86,7 +134,7 @@
     "published_date": "2026-12-04T22:19:30+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-08T21:11:08.052805+00:00",
+    "fetched_at": "2026-12-09T23:55:15.014605+00:00",
     "date_precision": "day"
   },
   {
@@ -100,7 +148,7 @@
     "published_date": "2026-12-04T15:11:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-08T21:11:04.445923+00:00",
+    "fetched_at": "2026-12-09T23:55:12.182521+00:00",
     "date_precision": "day"
   },
   {
@@ -112,7 +160,7 @@
     "published_date": "2026-12-04T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-08T21:11:11.183471+00:00",
+    "fetched_at": "2026-12-09T23:55:17.706431+00:00",
     "date_precision": "day"
   },
   {
@@ -126,7 +174,7 @@
     "published_date": "2026-12-03T16:57:23+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-08T21:11:04.450480+00:00",
+    "fetched_at": "2026-12-09T23:55:12.186156+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +188,7 @@
     "published_date": "2026-12-03T16:46:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-08T21:11:04.450653+00:00",
+    "fetched_at": "2026-12-09T23:55:12.186322+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +202,7 @@
     "published_date": "2026-12-02T20:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-08T21:11:01.370974+00:00",
+    "fetched_at": "2026-12-09T23:55:09.303514+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +216,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-08T21:11:02.178600+00:00",
+    "fetched_at": "2026-12-09T23:55:10.006380+00:00",
     "date_precision": "day"
   },
   {
@@ -180,7 +228,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-08T21:11:13.074890+00:00",
+    "fetched_at": "2026-12-09T23:55:18.946790+00:00",
     "date_precision": "day"
   },
   {
@@ -192,45 +240,7 @@
     "published_date": "2026-12-02T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-08T21:11:13.075400+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Takeaways from practicing incident investigation",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "1. Summary METR has recently started investigating incidents at frontier AI companies. To practice conducting these investigations in a low-stakes setting, we at the model behavior team 1 decided to investigate some of our own runs in which we observed unusual agent behavior. We think this taught us some valuable lessons about how to run evaluations and investigate incidents. Our main takeaways are the following: Many evaluation harnesses let an agent’s code use the harness’s own model access. Two widely-used evaluation harnesses (namely, Harbor and Inspect ’s Agent Bridge ) allow agents to call models by using the harness’s own model access. Cross-referencing transcripts with network logs lets us be confident about what agents did. Taking this investigation seriously meant we wanted to make sure that we didn’t miss anything important about the agents’ actions.",
-    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
-    "published_date": "2026-12-01T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-08T21:11:07.252449+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "We share results from our hardest cyber range test yet, their implications and what they mean for measuring AI cyber capabilities",
-    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-    "published_date": "2026-12-01T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-08T21:11:13.075933+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Looped models can self-correct",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "Looped models can self-correct TL;DR: Looped models run a block of layers multiple times for each token. Can later loops undo an intervention made early on? We find that they can. Sometimes, almost completely. For example, NVIDIA's Dory model has a refusal rate of 92.1% on a standard harmful prompts benchmark. Erasing the refusal direction in both of its usual loops cuts that down to 10.4%. But two extra loops with the edit switched off brings refusal back to 91.0%. In Qwen, our non-looped control, an edit in the middle still influences the output after all layers are processed. We demonstrate this self-correction phenomenon across four looped models (Ouro, Nanbeige, Dory and Inkling). Lastly, we close by proposing two new threat models. Future models with more advanced versions of this capability could make monitoring more difficult and undo safety control interventions.",
-    "url": "https://www.matsprogram.org/research/looped-models-can-self-correct",
-    "published_date": "2026-12-01T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-08T21:11:15.975268+00:00",
+    "fetched_at": "2026-12-09T23:55:18.947293+00:00",
     "date_precision": "day"
   }
 ]
