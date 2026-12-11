@@ -1,26 +1,118 @@
 [
   {
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "authors": [
+      "Microsoft Research Team"
+    ],
+    "organization": "Microsoft Research",
+    "abstract": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "published_date": "2026-12-11T02:00:19+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.microsoft.com/en-us/research/feed/",
+    "fetched_at": "2026-12-11T02:22:27.824743+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Pretraining Data Can Play a Large Role in Misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-09T00:00:00+00:00",
+    "published_date": "2026-12-11T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-09T23:55:16.697907+00:00",
+    "fetched_at": "2026-12-11T02:22:36.628416+00:00",
     "date_precision": "month"
   },
   {
-    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-11T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-11T02:22:40.452326+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "authors": [
+      "OpenAI News"
+    ],
+    "organization": "OpenAI",
+    "abstract": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "published_date": "2026-12-10T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://openai.com/news/rss.xml",
+    "fetched_at": "2026-12-11T02:22:28.843634+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "The Stop AI Now (SAIN) Plan",
+    "authors": [
+      "David Scott Krueger"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international moratorium on frontier AI development. The most promising approach involves governing AI computing hardware. [1] The SAIN plan is meant to address the societal-scale risks of AI : not only loss of control and human extinction, but also human disempowerment, concentration of power, mass unemployment, mass surveillance, and facilitating the creation of destructive technologies. [2] These risks are becoming more severe as more powerful AI is developed. The SAIN Plan treats this situation as an emergency and is motivated by an understanding of the scope, depth, and urgency of these risks .",
+    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+    "published_date": "2026-12-10T04:27:28+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-11T02:22:31.654117+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "authors": [
+      "Anthropic News"
+    ],
+    "organization": "Anthropic",
+    "abstract": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "published_date": "2026-12-10T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+    "fetched_at": "2026-12-11T02:22:28.024513+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Towards safer frontier AI development: our first technical best practices",
+    "authors": [],
+    "organization": "UK AISI",
+    "abstract": "Our first version of technical best practices cover monitoring, transparency on AI R&D acceleration and risk documentation for high-stakes activities.",
+    "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "published_date": "2026-12-10T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.aisi.gov.uk/work",
+    "fetched_at": "2026-12-11T02:22:39.658272+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Reducing Insider Risk at Frontier AI Labs: Safeguarding Critical Assets While Preserving Workforce Productivity and Trust",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Research Dec 10, 2026 Frontier artificial intelligence labs must protect critical assets while preserving openness, productivity, and trust. The authors developed an insider risk model for these labs, designed around their unique risks, culture, and environment.",
+    "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+    "published_date": "2026-12-10T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-11T02:22:40.220049+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "AllBlog Posts",
     "authors": [],
     "organization": "Apollo Research",
-    "abstract": "09 December 2026 Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them.",
+    "abstract": "Latest 09 December 2026 Scheming Assessments: Apollo Research's Embedded Evaluations Program Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them. scheming, scheming assessments, embedded evaluations, evals, training run assessments, oversight, monitoring, frontier AI 19 November 2026 Towards embedded evaluations for AI monitoring Six claims for testing whether AI monitors would catch a rogue internal deployment at frontier labs: coverage, capability, trust, disclosure and what’s next. embedded evaluations, evals, monitoring, AI monitoring, frontier AI 16 November 2026 A Pilot Towards Embedded Evaluations Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
     "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-09T23:55:17.547092+00:00",
+    "fetched_at": "2026-12-11T02:22:37.802649+00:00",
     "date_precision": "day"
   },
   {
@@ -32,7 +124,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-09T23:55:19.469296+00:00",
+    "fetched_at": "2026-12-11T02:22:40.220335+00:00",
     "date_precision": "day"
   },
   {
@@ -44,7 +136,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-09T23:55:18.945738+00:00",
+    "fetched_at": "2026-12-11T02:22:39.658827+00:00",
     "date_precision": "day"
   },
   {
@@ -56,7 +148,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-09T23:55:19.469541+00:00",
+    "fetched_at": "2026-12-11T02:22:40.220593+00:00",
     "date_precision": "day"
   },
   {
@@ -68,7 +160,7 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-09T23:55:21.040551+00:00",
+    "fetched_at": "2026-12-11T02:22:42.075327+00:00",
     "date_precision": "day"
   },
   {
@@ -80,7 +172,7 @@
     "published_date": "2026-12-06T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-09T23:55:21.041767+00:00",
+    "fetched_at": "2026-12-11T02:22:42.076565+00:00",
     "date_precision": "day"
   },
   {
@@ -94,7 +186,7 @@
     "published_date": "2026-12-05T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-09T23:55:14.212193+00:00",
+    "fetched_at": "2026-12-11T02:22:33.874141+00:00",
     "date_precision": "day"
   },
   {
@@ -108,7 +200,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-09T23:55:08.599680+00:00",
+    "fetched_at": "2026-12-11T02:22:28.024556+00:00",
     "date_precision": "day"
   },
   {
@@ -120,7 +212,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-09T23:55:21.042514+00:00",
+    "fetched_at": "2026-12-11T02:22:42.077325+00:00",
     "date_precision": "day"
   },
   {
@@ -134,7 +226,7 @@
     "published_date": "2026-12-04T22:19:30+00:00",
     "source_type": "rss",
     "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-09T23:55:15.014605+00:00",
+    "fetched_at": "2026-12-11T02:22:34.811161+00:00",
     "date_precision": "day"
   },
   {
@@ -148,7 +240,7 @@
     "published_date": "2026-12-04T15:11:24+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-09T23:55:12.182521+00:00",
+    "fetched_at": "2026-12-11T02:22:31.654387+00:00",
     "date_precision": "day"
   },
   {
@@ -160,87 +252,7 @@
     "published_date": "2026-12-04T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-09T23:55:17.706431+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-    "authors": [
-      "Teun van der Weij"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics. The research agenda and broader judgments about the role of RL dynamics in reducing AI risk are those of the Apollo Research authors and do not necessarily reflect the views of the other authors or their institutions. TL;DR. Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change.",
-    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
-    "published_date": "2026-12-03T16:57:23+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-09T23:55:12.186156+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Toward a science of RL dynamics",
-    "authors": [
-      "Teun van der Weij"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training. [2] This is the first post in a series of two. In our second post ( arXiv ), we describe a specific direction we pursued. Which training pressures cause misaligned traits to change during RL? Are proposed mitigation techniques sufficient to eliminate all of these pressures, and will they remain successful post- RSI ? Answering these questions requires understanding RL dynamics , that is, how traits (which include behaviors and cognitive patterns) of AI systems change during RL runs. So far, RL dynamics has been predominantly studied empirically ( Apollo Research, 2026 ; Anthropic, 2025 ; Schoen &amp; Nitishinskaya, 2026 ; Pan et al., 2022 ).",
-    "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
-    "published_date": "2026-12-03T16:46:24+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-09T23:55:12.186322+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "published_date": "2026-12-02T20:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-09T23:55:09.303514+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "“Preventing AI research sabotage will be very hard” by Keshav",
-    "authors": [
-      "Redwood Research Blog"
-    ],
-    "organization": "Redwood Research",
-    "abstract": "As AI models become more capable, they will automate more and more of our safety research. Some kinds of misaligned models would want to sabotage that research, since it could catch their misalignment or help us align their successors. Assuming that deliberate saboteur AIs like this emerge, would we catch them? If we can’t, automated researchers could slow down safety progress without us noticing, and we might end up building egregiously misaligned superintelligent AI capable of taking over. This problem isn’t purely hypothetical. OpenAI found that its most powerful model, GPT-6 Astra, underperformed on AI safety research relative to capabilities research. While this behavior was probably not a strategic play by a scheming model—OpenAI hypothesizes it may have developed from harmlessness training—it's evidence that sabotage-like behavior can emerge and slip past monitoring systems. So model developers need a solid plan for catching and preventing research sabotage.",
-    "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
-    "published_date": "2026-12-02T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-09T23:55:10.006380+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Technical primer: The monitorability of frontier AI systems",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "An introduction to AI monitorability: how we oversee what AI systems are doing, the challenges, and how best practice can help.",
-    "url": "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems",
-    "published_date": "2026-12-02T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-09T23:55:18.946790+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "How AI systems are becoming harder to monitor",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "Our pre-deployment testing indicates that several of the properties that make AI systems monitorable are weakening. We set out what we’ve found, what others are reporting, and what it means for oversight.",
-    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
-    "published_date": "2026-12-02T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-09T23:55:18.947293+00:00",
+    "fetched_at": "2026-12-11T02:22:37.905571+00:00",
     "date_precision": "day"
   }
 ]
