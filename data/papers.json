@@ -1,5 +1,57 @@
 [
   {
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-12T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-12T02:13:26.944258+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-12T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-12T02:13:30.989168+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Ambitious mechanistic estimation",
+    "authors": [
+      "Jacob_Hilton"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "This document lays out ARC's approach to indefinitely scalable alignment : how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system. [1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail. [2] In short, ARC's approach is ambitious mechanistic estimation : something that would achieve the safety objectives of ambitious mechanistic interpretability [3] – detecting and preventing dangerous cognition inside neural networks – but using an algorithmic approach, without necessarily producing human-understandable artifacts.",
+    "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+    "published_date": "2026-12-11T16:51:10+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-12T02:13:23.093315+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "How do AI agents behave when facing human and AI adversaries?",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "Introduction Some AI takeover scenarios involve a rogue deployment 1 that is robust to high-priority human effort to shut it down. These scenarios may require agents to navigate settings very unlike those in traditional evaluations, where they face adversaries (humans and AIs) and react to dynamically changing environments. However, evidence on these settings is relatively limited, especially evidence on interactions between humans and agents. In this post, we present observations from three preliminary case studies of agents in adversarial scenarios: Adversarial scenario Case study Agents face adversaries for control over a shared resource Agents compete for control of a simple software service and earn points for queries served while under their control. Agents face adversaries that hide their intentions Agents compete in social deception games that benefit from deceiving other players through actions or words.",
+    "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+    "published_date": "2026-12-11T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-12T02:13:24.437663+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
     "authors": [
       "Microsoft Research Team"
@@ -10,32 +62,8 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-11T02:22:27.824743+00:00",
+    "fetched_at": "2026-12-12T02:13:20.685348+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Pretraining Data Can Play a Large Role in Misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-11T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-11T02:22:36.628416+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-11T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-11T02:22:40.452326+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Reconstructing molecular structures with AI",
@@ -48,7 +76,7 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-11T02:22:28.843634+00:00",
+    "fetched_at": "2026-12-12T02:13:21.242100+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +90,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-11T02:22:31.654117+00:00",
+    "fetched_at": "2026-12-12T02:13:23.093593+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +104,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-11T02:22:28.024513+00:00",
+    "fetched_at": "2026-12-12T02:13:20.755975+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +116,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-11T02:22:39.658272+00:00",
+    "fetched_at": "2026-12-12T02:13:29.842252+00:00",
     "date_precision": "day"
   },
   {
@@ -100,7 +128,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-11T02:22:40.220049+00:00",
+    "fetched_at": "2026-12-12T02:13:30.748890+00:00",
     "date_precision": "day"
   },
   {
@@ -112,7 +140,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-11T02:22:37.802649+00:00",
+    "fetched_at": "2026-12-12T02:13:27.921698+00:00",
     "date_precision": "day"
   },
   {
@@ -124,7 +152,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-11T02:22:40.220335+00:00",
+    "fetched_at": "2026-12-12T02:13:30.749036+00:00",
     "date_precision": "day"
   },
   {
@@ -136,7 +164,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-11T02:22:39.658827+00:00",
+    "fetched_at": "2026-12-12T02:13:29.842511+00:00",
     "date_precision": "day"
   },
   {
@@ -148,7 +176,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-11T02:22:40.220593+00:00",
+    "fetched_at": "2026-12-12T02:13:30.749155+00:00",
     "date_precision": "day"
   },
   {
@@ -160,7 +188,7 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-11T02:22:42.075327+00:00",
+    "fetched_at": "2026-12-12T02:13:32.665638+00:00",
     "date_precision": "day"
   },
   {
@@ -172,7 +200,7 @@
     "published_date": "2026-12-06T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-11T02:22:42.076565+00:00",
+    "fetched_at": "2026-12-12T02:13:32.666222+00:00",
     "date_precision": "day"
   },
   {
@@ -186,7 +214,7 @@
     "published_date": "2026-12-05T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-11T02:22:33.874141+00:00",
+    "fetched_at": "2026-12-12T02:13:24.437796+00:00",
     "date_precision": "day"
   },
   {
@@ -200,7 +228,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-11T02:22:28.024556+00:00",
+    "fetched_at": "2026-12-12T02:13:20.755995+00:00",
     "date_precision": "day"
   },
   {
@@ -212,47 +240,7 @@
     "published_date": "2026-12-05T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-11T02:22:42.077325+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-    "authors": [
-      "Jordan Nanos"
-    ],
-    "organization": "SemiAnalysis",
-    "abstract": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China&#8217;s Response, and Future Predictions",
-    "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-    "published_date": "2026-12-04T22:19:30+00:00",
-    "source_type": "rss",
-    "source_url": "https://newsletter.semianalysis.com/feed",
-    "fetched_at": "2026-12-11T02:22:34.811161+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "My AGI safety research: 2026 review, ’27 plans",
-    "authors": [
-      "Steven Byrnes"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].” ELEANOR: “[Robustly positive AI x-risk interventions] are real.” JASON: “That’s the spirit, Eleanor. They’re real to me too.” –After a The Good Place meme by @Linch 1. Background &amp; threat model (copied from last year, with minor updates) The main threat model I’m working to address is the same as it’s been since I was hobby-blogging about AGI safety in 2019.",
-    "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
-    "published_date": "2026-12-04T15:11:24+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-11T02:22:31.654387+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "On cumulative squared error for mechanistic estimators",
-    "authors": [],
-    "organization": "ARC",
-    "abstract": "This short note is to report some positive and negative results about a conjectured strengthening of ARC's matching sampling principle. Our matching sampling principle states that for any computational process that…»",
-    "url": "https://www.alignment.org/blog/on-cumulative-squared-error-for-mechanistic-estimators/",
-    "published_date": "2026-12-04T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-11T02:22:37.905571+00:00",
+    "fetched_at": "2026-12-12T02:13:32.666597+00:00",
     "date_precision": "day"
   }
 ]
