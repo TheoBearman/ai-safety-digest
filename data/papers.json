@@ -5,23 +5,25 @@
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-12T00:00:00+00:00",
+    "published_date": "2026-12-13T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-12T02:13:26.944258+00:00",
+    "fetched_at": "2026-12-13T00:56:29.031294+00:00",
     "date_precision": "month"
   },
   {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-12T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-12T02:13:30.989168+00:00",
-    "date_precision": "month"
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "authors": [
+      "Marius Hobbhahn"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model. Part 3: Oversight assessments: Check whether a scheming model acting inside the AI developer would be detected by the developer's monitoring. Method assessments: We proactively red-team the methods that the other three parts rely on, e.g. running monitorability evals to understand whether the chain-of-thought is sufficiently monitorable. Incident investigations: Incidents can either be investigated as evidence for any of the three parts or as a standalone investigation that focuses on a single incident or phenomenon. Science of embedded evaluations: How we have reorganized Apollo Research to support scheming assessments.",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "published_date": "2026-12-12T14:06:06+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-13T00:56:24.846684+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Ambitious mechanistic estimation",
@@ -34,7 +36,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-12T02:13:23.093315+00:00",
+    "fetched_at": "2026-12-13T00:56:24.847144+00:00",
     "date_precision": "day"
   },
   {
@@ -48,7 +50,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-12T02:13:24.437663+00:00",
+    "fetched_at": "2026-12-13T00:56:26.396636+00:00",
     "date_precision": "day"
   },
   {
@@ -62,7 +64,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-12T02:13:20.685348+00:00",
+    "fetched_at": "2026-12-13T00:56:21.969786+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +78,19 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-12T02:13:21.242100+00:00",
+    "fetched_at": "2026-12-13T00:56:22.626546+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-10T05:07:22+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-13T00:56:33.224783+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +104,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-12T02:13:23.093593+00:00",
+    "fetched_at": "2026-12-13T00:56:24.847417+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +118,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-12T02:13:20.755975+00:00",
+    "fetched_at": "2026-12-13T00:56:22.098465+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +130,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-12T02:13:29.842252+00:00",
+    "fetched_at": "2026-12-13T00:56:32.056440+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +142,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-12T02:13:30.748890+00:00",
+    "fetched_at": "2026-12-13T00:56:32.952963+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +154,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-12T02:13:27.921698+00:00",
+    "fetched_at": "2026-12-13T00:56:30.364321+00:00",
     "date_precision": "day"
   },
   {
@@ -152,7 +166,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-12T02:13:30.749036+00:00",
+    "fetched_at": "2026-12-13T00:56:32.953116+00:00",
     "date_precision": "day"
   },
   {
@@ -164,7 +178,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-12T02:13:29.842511+00:00",
+    "fetched_at": "2026-12-13T00:56:32.056704+00:00",
     "date_precision": "day"
   },
   {
@@ -176,7 +190,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-12T02:13:30.749155+00:00",
+    "fetched_at": "2026-12-13T00:56:32.953236+00:00",
     "date_precision": "day"
   },
   {
@@ -188,7 +202,7 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-12T02:13:32.665638+00:00",
+    "fetched_at": "2026-12-13T00:56:35.196623+00:00",
     "date_precision": "day"
   },
   {
@@ -200,47 +214,7 @@
     "published_date": "2026-12-06T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-12T02:13:32.666222+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not. In short, we think that models also differ in their ability to effectively use multiple output tokens, and that improvements in this ability can drive progress on benchmarks, even whilst base-model log-perplexity changes little. We think that OpenAI models have historically differed in the balance of these two factors over time, and that this, combined with ECI and MCI allowing flexible output token use, is a possible explanation for the trend break discrepancy. 1 2 Base model log-perplexity seems likely to be at least somewhat correlated with various aspects of intelligence.",
-    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
-    "published_date": "2026-12-05T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-12T02:13:24.437796+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "published_date": "2026-12-05T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-12T02:13:20.755995+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "PreTrainBench: Can Agents Automate Pre-Training?",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "PreTrainBench: Can Agents Automate Pre-Training? AI R&D automation is witnessing a marked acceleration in late 2026 [1, 2, 3, 4]. Recent internal and independent assessments suggest that AI agents are providing substantial uplift in human-led R&D, where one METR report at Anthropic estimates a ~2x internal speed-up in capability progress [5, 6, 7]. At the same time, compounding hardware, systems, and algorithmic progress multiplies effective compute, with OpenAI reporting 4-10x faster reductions in base log-perplexity [8]. As AI becomes increasingly intertwined with its own development, we need a clearer picture of how much of this process remains under human direction and within human understanding. ​ Pre-training has historically been one of the principal drivers of AI progress [9, 10], and stands as a key target for automation, owing to its well-defined and empirically verifiable nature.",
-    "url": "https://www.matsprogram.org/research/pretrainbench",
-    "published_date": "2026-12-05T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-12T02:13:32.666597+00:00",
+    "fetched_at": "2026-12-13T00:56:35.197252+00:00",
     "date_precision": "day"
   }
 ]
