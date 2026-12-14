@@ -5,10 +5,10 @@
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-13T00:00:00+00:00",
+    "published_date": "2026-12-14T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-13T00:56:29.031294+00:00",
+    "fetched_at": "2026-12-14T00:36:13.312892+00:00",
     "date_precision": "month"
   },
   {
@@ -22,7 +22,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-13T00:56:24.846684+00:00",
+    "fetched_at": "2026-12-14T00:36:08.694727+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +36,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-13T00:56:24.847144+00:00",
+    "fetched_at": "2026-12-14T00:36:08.695610+00:00",
     "date_precision": "day"
   },
   {
@@ -50,7 +50,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-13T00:56:26.396636+00:00",
+    "fetched_at": "2026-12-14T00:36:10.466271+00:00",
     "date_precision": "day"
   },
   {
@@ -64,7 +64,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-13T00:56:21.969786+00:00",
+    "fetched_at": "2026-12-14T00:36:05.105516+00:00",
     "date_precision": "day"
   },
   {
@@ -78,7 +78,7 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-13T00:56:22.626546+00:00",
+    "fetched_at": "2026-12-14T00:36:05.875663+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +90,7 @@
     "published_date": "2026-12-10T05:07:22+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-13T00:56:33.224783+00:00",
+    "fetched_at": "2026-12-14T00:36:16.995227+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +104,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-13T00:56:24.847417+00:00",
+    "fetched_at": "2026-12-14T00:36:08.696102+00:00",
     "date_precision": "day"
   },
   {
@@ -118,7 +118,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-13T00:56:22.098465+00:00",
+    "fetched_at": "2026-12-14T00:36:05.238182+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +130,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-13T00:56:32.056440+00:00",
+    "fetched_at": "2026-12-14T00:36:15.797471+00:00",
     "date_precision": "day"
   },
   {
@@ -142,7 +142,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-13T00:56:32.952963+00:00",
+    "fetched_at": "2026-12-14T00:36:16.838252+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +154,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-13T00:56:30.364321+00:00",
+    "fetched_at": "2026-12-14T00:36:14.253290+00:00",
     "date_precision": "day"
   },
   {
@@ -166,7 +166,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-13T00:56:32.953116+00:00",
+    "fetched_at": "2026-12-14T00:36:16.838480+00:00",
     "date_precision": "day"
   },
   {
@@ -178,7 +178,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-13T00:56:32.056704+00:00",
+    "fetched_at": "2026-12-14T00:36:15.797945+00:00",
     "date_precision": "day"
   },
   {
@@ -190,7 +190,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-13T00:56:32.953236+00:00",
+    "fetched_at": "2026-12-14T00:36:16.838675+00:00",
     "date_precision": "day"
   },
   {
@@ -202,19 +202,7 @@
     "published_date": "2026-12-07T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-13T00:56:35.196623+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood. This gap matters as safety evaluations typically assess models in an evaluation-specific harness that can differ substantially from those used in deployment. We evaluate four models using three open-source harnesses plus the model-specific vendor CLIs across five agent safety settings. We observe harness changes that shift safety-relevant behavior rates by at least 10 percentage points relative to the same model's reference harness. Such cases span all five evaluations and all four models, with differences up to 46 percentage points in fraud concealment. Harness effects vary: a harness that increases safe behavior on one model may reduce it on another. Component ablations show that prompt and tool effects depend on the model and task.",
-    "url": "https://www.matsprogram.org/research/more-than-just-a-model-evaluating-the-effect-of-agent-harnesses-on-safety",
-    "published_date": "2026-12-06T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-13T00:56:35.197252+00:00",
+    "fetched_at": "2026-12-14T00:36:18.526473+00:00",
     "date_precision": "day"
   }
 ]
