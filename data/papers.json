@@ -1,15 +1,109 @@
 [
   {
+    "title": "Option Development",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
+    "url": "https://cset.georgetown.edu/publication/option-development/",
+    "published_date": "2026-12-15T03:56:09+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-15T06:14:27.602273+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Pretraining Data Can Play a Large Role in Misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-14T00:00:00+00:00",
+    "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-14T00:36:13.312892+00:00",
+    "fetched_at": "2026-12-15T06:14:24.339963+00:00",
     "date_precision": "month"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-15T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-15T06:14:27.602491+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Is Insurance the Answer?",
+    "authors": [
+      "Dean W. Ball"
+    ],
+    "organization": "Dean Ball",
+    "abstract": "Research from Dean Ball titled 'Is Insurance the Answer?'. Published 2026-12-14. Authors: Dean W. Ball.",
+    "url": "https://www.hyperdimensional.co/p/is-insurance-the-answer",
+    "published_date": "2026-12-14T21:30:44+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.hyperdimensional.co/feed",
+    "fetched_at": "2026-12-15T06:14:22.372331+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Astra 6.3: The System Card",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Research from Zvi Mowshowitz titled 'Astra 6.3: The System Card'. Published 2026-12-14. Authors: Zvi Mowshowitz.",
+    "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+    "published_date": "2026-12-14T17:39:31+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-15T06:14:21.618511+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "authors": [
+      "Mark Russinovich"
+    ],
+    "organization": "Microsoft Research",
+    "abstract": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "published_date": "2026-12-14T17:01:03+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.microsoft.com/en-us/research/feed/",
+    "fetched_at": "2026-12-15T06:14:17.274505+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Risk Rises For Anthropic’s Model 7",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D.",
+    "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+    "published_date": "2026-12-13T13:31:37+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-15T06:14:21.618535+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Alignment: Fake It Until You Make It",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
+    "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+    "published_date": "2026-12-12T17:30:39+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-15T06:14:21.618548+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
@@ -22,7 +116,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-14T00:36:08.694727+00:00",
+    "fetched_at": "2026-12-15T06:14:19.818134+00:00",
     "date_precision": "day"
   },
   {
@@ -36,7 +130,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-14T00:36:08.695610+00:00",
+    "fetched_at": "2026-12-15T06:14:19.818727+00:00",
     "date_precision": "day"
   },
   {
@@ -50,7 +144,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-14T00:36:10.466271+00:00",
+    "fetched_at": "2026-12-15T06:14:21.239380+00:00",
     "date_precision": "day"
   },
   {
@@ -64,7 +158,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-14T00:36:05.105516+00:00",
+    "fetched_at": "2026-12-15T06:14:17.274523+00:00",
     "date_precision": "day"
   },
   {
@@ -78,19 +172,7 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-14T00:36:05.875663+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-10T05:07:22+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-14T00:36:16.995227+00:00",
+    "fetched_at": "2026-12-15T06:14:17.920925+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +186,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-14T00:36:08.696102+00:00",
+    "fetched_at": "2026-12-15T06:14:19.819071+00:00",
     "date_precision": "day"
   },
   {
@@ -118,7 +200,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-14T00:36:05.238182+00:00",
+    "fetched_at": "2026-12-15T06:14:17.377798+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +212,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-14T00:36:15.797471+00:00",
+    "fetched_at": "2026-12-15T06:14:27.129008+00:00",
     "date_precision": "day"
   },
   {
@@ -142,19 +224,19 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-14T00:36:16.838252+00:00",
+    "fetched_at": "2026-12-15T06:14:27.516314+00:00",
     "date_precision": "day"
   },
   {
-    "title": "AllBlog Posts",
+    "title": "Featuredposts",
     "authors": [],
     "organization": "Apollo Research",
-    "abstract": "Latest 09 December 2026 Scheming Assessments: Apollo Research's Embedded Evaluations Program Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them. scheming, scheming assessments, embedded evaluations, evals, training run assessments, oversight, monitoring, frontier AI 19 November 2026 Towards embedded evaluations for AI monitoring Six claims for testing whether AI monitors would catch a rogue internal deployment at frontier labs: coverage, capability, trust, disclosure and what’s next. embedded evaluations, evals, monitoring, AI monitoring, frontier AI 16 November 2026 A Pilot Towards Embedded Evaluations Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
+    "abstract": "highlights Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them. Six claims for testing whether AI monitors would catch a rogue internal deployment at frontier labs: coverage, capability, trust, disclosure and what’s next. Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
     "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-14T00:36:14.253290+00:00",
+    "fetched_at": "2026-12-15T06:14:25.329877+00:00",
     "date_precision": "day"
   },
   {
@@ -166,7 +248,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-14T00:36:16.838480+00:00",
+    "fetched_at": "2026-12-15T06:14:27.516487+00:00",
     "date_precision": "day"
   },
   {
@@ -178,7 +260,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-14T00:36:15.797945+00:00",
+    "fetched_at": "2026-12-15T06:14:27.129329+00:00",
     "date_precision": "day"
   },
   {
@@ -190,19 +272,7 @@
     "published_date": "2026-12-08T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-14T00:36:16.838675+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning Large language models can have hidden propensities: behaviours that arise only in rare contexts. These hidden propensities pose a challenge to alignment audits, which seek to uncover problematic model behaviour but are limited in scope to scenarios anticipated by the auditor. To address this challenge, we explore limited-parameter finetuning (LPF) on examples of a target behaviour. While training 3–15% of model parameters, LPF reveals whether the model has a hidden propensity, even when standard behavioural evaluations cannot. LPF succeeds on a suite of model organisms with hidden propensities (8B-14B parameters), and also surfaces naturally occurring hidden propensities in open-weight models (27-32B parameters). LPF can thus distinguish between behaviourally equivalent models, even without knowing the context in which the propensity surfaces. LPF provides a novel affordance that may be useful for auditing frontier AI models.",
-    "url": "https://www.matsprogram.org/research/uncovering-hidden-propensities-in-language-models-via-limited-parameter-finetuning",
-    "published_date": "2026-12-07T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-14T00:36:18.526473+00:00",
+    "fetched_at": "2026-12-15T06:14:27.516634+00:00",
     "date_precision": "day"
   }
 ]
