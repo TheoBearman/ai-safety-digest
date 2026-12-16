@@ -1,5 +1,71 @@
 [
   {
+    "title": "Current Research Threads in Agent Foundations at Resolution",
+    "authors": [
+      "SamEisenstat"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds. Engineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the technologies they explained. The AI revolution is similar: theoretical understanding is lagging behind engineering progress. This is dangerous, as the risks involved in this technology are significant. Thinking about AI often involves concepts like belief, value, observation, and decision, which are based on an analogy between AI and human minds.",
+    "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+    "published_date": "2026-12-16T01:19:29+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-16T04:09:49.331387+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Pretraining data can play a large role in misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-16T04:09:52.827179+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Breaking Through",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
+    "url": "https://cset.georgetown.edu/publication/breaking-through/",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-16T04:09:57.772036+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "authors": [
+      "OpenAI News"
+    ],
+    "organization": "OpenAI",
+    "abstract": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "published_date": "2026-12-15T18:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://openai.com/news/rss.xml",
+    "fetched_at": "2026-12-16T04:09:47.147596+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). We evaluated 13 models as agents and 27 as monitors across 491 task pairs from SHUSHCAST and LinuxArena . We ended up evaluating ~367,000 (agent, monitor, task pair) combinations across four reasoning conditions, giving us 1.64 million observations ( Section 2.3 ). We fit a simple statistical model to estimate agent concealment and monitor detection abilities on a common scale, accounting for how difficult each side task is to conceal within its main task.",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "published_date": "2026-12-15T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-16T04:09:50.726100+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Option Development",
     "authors": [],
     "organization": "CSET",
@@ -8,32 +74,32 @@
     "published_date": "2026-12-15T03:56:09+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-15T06:14:27.602273+00:00",
+    "fetched_at": "2026-12-16T04:09:57.772275+00:00",
     "date_precision": "day"
   },
   {
-    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "title": "Gemini Decision 2: A frontier decision model",
     "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "organization": "Google DeepMind",
+    "abstract": "Research from Google DeepMind titled 'Gemini Decision 2: A frontier decision model'. Published 2026-12-15.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-15T06:14:24.339963+00:00",
-    "date_precision": "month"
+    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
+    "fetched_at": "2026-12-16T04:09:53.107978+00:00",
+    "date_precision": "day"
   },
   {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "title": "Winter School on Mechanistic Estimation for Neural Networks",
     "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "organization": "ARC",
+    "abstract": "The Alignment Research Center and the Mathematical AI Safety Institute (MAISI) are co-organizing a Winter School on Mechanistic Estimation for Neural Networks from February 16th to 19th, 2027 at the Simons Laufer…»",
+    "url": "https://www.alignment.org/blog/winter-school-on-mechanistic-estimation-for-neural-networks/",
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-15T06:14:27.602491+00:00",
-    "date_precision": "month"
+    "source_url": "https://www.alignment.org/blog/",
+    "fetched_at": "2026-12-16T04:09:56.117364+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Is Insurance the Answer?",
@@ -46,21 +112,7 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-15T06:14:22.372331+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Astra 6.3: The System Card",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Research from Zvi Mowshowitz titled 'Astra 6.3: The System Card'. Published 2026-12-14. Authors: Zvi Mowshowitz.",
-    "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
-    "published_date": "2026-12-14T17:39:31+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-15T06:14:21.618511+00:00",
+    "fetched_at": "2026-12-16T04:09:51.478030+00:00",
     "date_precision": "day"
   },
   {
@@ -74,35 +126,7 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-15T06:14:17.274505+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Risk Rises For Anthropic’s Model 7",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D.",
-    "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-    "published_date": "2026-12-13T13:31:37+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-15T06:14:21.618535+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Alignment: Fake It Until You Make It",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
-    "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
-    "published_date": "2026-12-12T17:30:39+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-15T06:14:21.618548+00:00",
+    "fetched_at": "2026-12-16T04:09:46.659400+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +140,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-15T06:14:19.818134+00:00",
+    "fetched_at": "2026-12-16T04:09:49.331537+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +154,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-15T06:14:19.818727+00:00",
+    "fetched_at": "2026-12-16T04:09:49.331962+00:00",
     "date_precision": "day"
   },
   {
@@ -144,7 +168,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-15T06:14:21.239380+00:00",
+    "fetched_at": "2026-12-16T04:09:50.726303+00:00",
     "date_precision": "day"
   },
   {
@@ -158,7 +182,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-15T06:14:17.274523+00:00",
+    "fetched_at": "2026-12-16T04:09:46.659419+00:00",
     "date_precision": "day"
   },
   {
@@ -172,7 +196,19 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-15T06:14:17.920925+00:00",
+    "fetched_at": "2026-12-16T04:09:47.147827+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-10T05:07:22+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-16T04:09:57.772436+00:00",
     "date_precision": "day"
   },
   {
@@ -186,7 +222,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-15T06:14:19.819071+00:00",
+    "fetched_at": "2026-12-16T04:09:49.332225+00:00",
     "date_precision": "day"
   },
   {
@@ -200,7 +236,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-15T06:14:17.377798+00:00",
+    "fetched_at": "2026-12-16T04:09:46.749226+00:00",
     "date_precision": "day"
   },
   {
@@ -212,7 +248,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-15T06:14:27.129008+00:00",
+    "fetched_at": "2026-12-16T04:09:57.224859+00:00",
     "date_precision": "day"
   },
   {
@@ -224,7 +260,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-15T06:14:27.516314+00:00",
+    "fetched_at": "2026-12-16T04:09:57.592555+00:00",
     "date_precision": "day"
   },
   {
@@ -236,7 +272,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-15T06:14:25.329877+00:00",
+    "fetched_at": "2026-12-16T04:09:56.013700+00:00",
     "date_precision": "day"
   },
   {
@@ -248,31 +284,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-15T06:14:27.516487+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "published_date": "2026-12-08T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-15T06:14:27.129329+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Dec 8, 2026 Using an “if-then” framework, the authors explore artificial intelligence–enabled biological tools’ hazardous capabilities and their risk thresholds, mapping these capabilities to associated policy responses, and recommending risk mitigations.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA5277-1.html",
-    "published_date": "2026-12-08T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-15T06:14:27.516634+00:00",
+    "fetched_at": "2026-12-16T04:09:57.592687+00:00",
     "date_precision": "day"
   }
 ]
