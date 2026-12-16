@@ -10,7 +10,21 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:49.331387+00:00",
+    "fetched_at": "2026-12-16T19:19:22.041908+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "authors": [
+      "Anthropic News"
+    ],
+    "organization": "Anthropic",
+    "abstract": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+    "fetched_at": "2026-12-16T19:19:17.991524+00:00",
     "date_precision": "day"
   },
   {
@@ -22,7 +36,55 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-16T04:09:52.827179+00:00",
+    "fetched_at": "2026-12-16T19:19:27.545829+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Mapping the terrain of AI in research: A rapid review of the literature to inform the design of the 2026 National AI in Research Survey in the UK",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Research Dec 16, 2026 Commissioned by the UK Metascience Unit, RAND Europe’s rapid literature review examines AI adoption, researcher attitudes and potential impacts across research. Its 12 findings helped shape the UK’s inaugural National AI in Research Survey in 2026.",
+    "url": "https://www.rand.org/pubs/research_reports/RRA5216-1.html",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-16T19:19:30.580309+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Mapping the terrain of AI in research: Findings from the 2026 National AI in Research Survey in the UK",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Research Dec 16, 2026 The UK National AI in Research Survey provides a first UK-wide baseline of how researchers use AI, what shapes uptake, and its perceived impacts. Based on 3,545 responses, it will inform policy for responsible, effective AI use in research.",
+    "url": "https://www.rand.org/pubs/research_reports/RRA5216-2.html",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-16T19:19:30.580548+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Mapping the terrain of AI in research",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Project Dec 16, 2026 RAND Europe administered, analysed and reported on the first ‘National AI in Research survey’ in the UK.",
+    "url": "https://www.rand.org/randeurope/research/projects/2026/ai-in-research-mapping-adoption-attitudes-and-impact-in-the-uk.html",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-16T19:19:30.580797+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Option Development",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
+    "url": "https://cset.georgetown.edu/publication/option-development/",
+    "published_date": "2026-12-16T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-16T19:19:30.755223+00:00",
     "date_precision": "month"
   },
   {
@@ -31,11 +93,11 @@
     "organization": "CSET",
     "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
     "url": "https://cset.georgetown.edu/publication/breaking-through/",
-    "published_date": "2026-12-16T00:00:00+00:00",
+    "published_date": "2026-12-15T19:46:13+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T04:09:57.772036+00:00",
-    "date_precision": "month"
+    "fetched_at": "2026-12-16T19:19:30.754729+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Dynamic Weird Machine Programming",
@@ -48,7 +110,7 @@
     "published_date": "2026-12-15T18:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-16T04:09:47.147596+00:00",
+    "fetched_at": "2026-12-16T19:19:18.748060+00:00",
     "date_precision": "day"
   },
   {
@@ -62,19 +124,7 @@
     "published_date": "2026-12-15T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:50.726100+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Option Development",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
-    "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-15T03:56:09+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T04:09:57.772275+00:00",
+    "fetched_at": "2026-12-16T19:19:24.934670+00:00",
     "date_precision": "day"
   },
   {
@@ -86,7 +136,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-16T04:09:53.107978+00:00",
+    "fetched_at": "2026-12-16T19:19:27.851253+00:00",
     "date_precision": "day"
   },
   {
@@ -98,7 +148,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-16T04:09:56.117364+00:00",
+    "fetched_at": "2026-12-16T19:19:28.775780+00:00",
     "date_precision": "day"
   },
   {
@@ -112,7 +162,7 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-16T04:09:51.478030+00:00",
+    "fetched_at": "2026-12-16T19:19:26.087592+00:00",
     "date_precision": "day"
   },
   {
@@ -126,7 +176,21 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-16T04:09:46.659400+00:00",
+    "fetched_at": "2026-12-16T19:19:17.852749+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Let's not abandon the hope of alignment moonshots",
+    "authors": [
+      "Ihor Kendiukhov"
+    ],
+    "organization": "LessWrong",
+    "abstract": "Research from LessWrong titled 'Let's not abandon the hope of alignment moonshots'. Published 2026-12-14. Authors: Ihor Kendiukhov.",
+    "url": "https://www.lesswrong.com/posts/9vjnWhEmw46FJgdog/let-s-not-abandon-the-hope-of-alignment-moonshots",
+    "published_date": "2026-12-14T15:53:24.093000+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.lesswrong.com/graphql",
+    "fetched_at": "2026-12-16T19:19:33.668000+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +204,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:49.331537+00:00",
+    "fetched_at": "2026-12-16T19:19:22.042186+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +218,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:49.331962+00:00",
+    "fetched_at": "2026-12-16T19:19:22.042962+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +232,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:50.726303+00:00",
+    "fetched_at": "2026-12-16T19:19:24.934954+00:00",
     "date_precision": "day"
   },
   {
@@ -182,7 +246,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-16T04:09:46.659419+00:00",
+    "fetched_at": "2026-12-16T19:19:17.852778+00:00",
     "date_precision": "day"
   },
   {
@@ -196,7 +260,7 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-16T04:09:47.147827+00:00",
+    "fetched_at": "2026-12-16T19:19:18.748472+00:00",
     "date_precision": "day"
   },
   {
@@ -208,7 +272,7 @@
     "published_date": "2026-12-10T05:07:22+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T04:09:57.772436+00:00",
+    "fetched_at": "2026-12-16T19:19:30.755563+00:00",
     "date_precision": "day"
   },
   {
@@ -222,7 +286,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T04:09:49.332225+00:00",
+    "fetched_at": "2026-12-16T19:19:22.043438+00:00",
     "date_precision": "day"
   },
   {
@@ -236,7 +300,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-16T04:09:46.749226+00:00",
+    "fetched_at": "2026-12-16T19:19:17.991617+00:00",
     "date_precision": "day"
   },
   {
@@ -248,7 +312,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-16T04:09:57.224859+00:00",
+    "fetched_at": "2026-12-16T19:19:30.228195+00:00",
     "date_precision": "day"
   },
   {
@@ -260,7 +324,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T04:09:57.592555+00:00",
+    "fetched_at": "2026-12-16T19:19:30.581584+00:00",
     "date_precision": "day"
   },
   {
@@ -272,7 +336,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-16T04:09:56.013700+00:00",
+    "fetched_at": "2026-12-16T19:19:28.396035+00:00",
     "date_precision": "day"
   },
   {
@@ -284,7 +348,7 @@
     "published_date": "2026-12-09T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T04:09:57.592687+00:00",
+    "fetched_at": "2026-12-16T19:19:30.581866+00:00",
     "date_precision": "day"
   }
 ]
