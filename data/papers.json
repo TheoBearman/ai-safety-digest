@@ -1,5 +1,41 @@
 [
   {
+    "title": "Pretraining data can play a large role in misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-17T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-17T15:39:10.280611+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance",
+    "authors": [],
+    "organization": "RAND",
+    "abstract": "Research Dec 17, 2026 This study draws on interviews with 16 expert practitioners to identify methodological challenges in human uplift studies of frontier AI systems and maps those challenges to proposed solutions.",
+    "url": "https://www.rand.org/pubs/external_publications/EP71599.html",
+    "published_date": "2026-12-17T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
+    "fetched_at": "2026-12-17T15:39:13.926513+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-17T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-17T15:39:14.119379+00:00",
+    "date_precision": "month"
+  },
+  {
     "title": "Current Research Threads in Agent Foundations at Resolution",
     "authors": [
       "SamEisenstat"
@@ -10,7 +46,7 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:22.041908+00:00",
+    "fetched_at": "2026-12-17T15:39:05.920978+00:00",
     "date_precision": "day"
   },
   {
@@ -24,20 +60,8 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-16T19:19:17.991524+00:00",
+    "fetched_at": "2026-12-17T15:39:02.839385+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Pretraining data can play a large role in misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-16T19:19:27.545829+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Mapping the terrain of AI in research: A rapid review of the literature to inform the design of the 2026 National AI in Research Survey in the UK",
@@ -48,7 +72,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T19:19:30.580309+00:00",
+    "fetched_at": "2026-12-17T15:39:13.926673+00:00",
     "date_precision": "day"
   },
   {
@@ -60,7 +84,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T19:19:30.580548+00:00",
+    "fetched_at": "2026-12-17T15:39:13.926826+00:00",
     "date_precision": "day"
   },
   {
@@ -72,20 +96,8 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T19:19:30.580797+00:00",
+    "fetched_at": "2026-12-17T15:39:13.926984+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Option Development",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
-    "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T19:19:30.755223+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Breaking Through",
@@ -96,7 +108,7 @@
     "published_date": "2026-12-15T19:46:13+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T19:19:30.754729+00:00",
+    "fetched_at": "2026-12-17T15:39:14.118831+00:00",
     "date_precision": "day"
   },
   {
@@ -110,7 +122,7 @@
     "published_date": "2026-12-15T18:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-16T19:19:18.748060+00:00",
+    "fetched_at": "2026-12-17T15:39:03.485987+00:00",
     "date_precision": "day"
   },
   {
@@ -124,7 +136,19 @@
     "published_date": "2026-12-15T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:24.934670+00:00",
+    "fetched_at": "2026-12-17T15:39:07.744507+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Option Development",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
+    "url": "https://cset.georgetown.edu/publication/option-development/",
+    "published_date": "2026-12-15T03:56:09+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-17T15:39:14.119146+00:00",
     "date_precision": "day"
   },
   {
@@ -136,7 +160,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-16T19:19:27.851253+00:00",
+    "fetched_at": "2026-12-17T15:39:10.729290+00:00",
     "date_precision": "day"
   },
   {
@@ -148,7 +172,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-16T19:19:28.775780+00:00",
+    "fetched_at": "2026-12-17T15:39:11.481908+00:00",
     "date_precision": "day"
   },
   {
@@ -162,7 +186,7 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-16T19:19:26.087592+00:00",
+    "fetched_at": "2026-12-17T15:39:08.740721+00:00",
     "date_precision": "day"
   },
   {
@@ -176,7 +200,7 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-16T19:19:17.852749+00:00",
+    "fetched_at": "2026-12-17T15:39:02.715514+00:00",
     "date_precision": "day"
   },
   {
@@ -190,7 +214,7 @@
     "published_date": "2026-12-14T15:53:24.093000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-16T19:19:33.668000+00:00",
+    "fetched_at": "2026-12-17T15:39:18.442028+00:00",
     "date_precision": "day"
   },
   {
@@ -204,7 +228,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:22.042186+00:00",
+    "fetched_at": "2026-12-17T15:39:05.921190+00:00",
     "date_precision": "day"
   },
   {
@@ -218,7 +242,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:22.042962+00:00",
+    "fetched_at": "2026-12-17T15:39:05.921830+00:00",
     "date_precision": "day"
   },
   {
@@ -232,7 +256,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:24.934954+00:00",
+    "fetched_at": "2026-12-17T15:39:07.744742+00:00",
     "date_precision": "day"
   },
   {
@@ -246,7 +270,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-16T19:19:17.852778+00:00",
+    "fetched_at": "2026-12-17T15:39:02.715536+00:00",
     "date_precision": "day"
   },
   {
@@ -260,19 +284,7 @@
     "published_date": "2026-12-10T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-16T19:19:18.748472+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-10T05:07:22+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-16T19:19:30.755563+00:00",
+    "fetched_at": "2026-12-17T15:39:03.486262+00:00",
     "date_precision": "day"
   },
   {
@@ -286,7 +298,7 @@
     "published_date": "2026-12-10T04:27:28+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-16T19:19:22.043438+00:00",
+    "fetched_at": "2026-12-17T15:39:05.922209+00:00",
     "date_precision": "day"
   },
   {
@@ -300,7 +312,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-16T19:19:17.991617+00:00",
+    "fetched_at": "2026-12-17T15:39:02.839459+00:00",
     "date_precision": "day"
   },
   {
@@ -312,7 +324,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-16T19:19:30.228195+00:00",
+    "fetched_at": "2026-12-17T15:39:12.918733+00:00",
     "date_precision": "day"
   },
   {
@@ -324,31 +336,7 @@
     "published_date": "2026-12-10T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T19:19:30.581584+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Featuredposts",
-    "authors": [],
-    "organization": "Apollo Research",
-    "abstract": "highlights Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them. Six claims for testing whether AI monitors would catch a rogue internal deployment at frontier labs: coverage, capability, trust, disclosure and what’s next. Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
-    "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
-    "published_date": "2026-12-09T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-16T19:19:28.396035+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Where Will Tax Revenue Come from If AI Replaces Workers?",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Podcast Dec 9, 2026 Duration39:17 Since payroll and income taxes supply about two-thirds of federal revenue, AI-driven job losses could shrink government coffers. How might tax code changes help?",
-    "url": "https://www.rand.org/pubs/podcasts/policy-minded/2026/where-will-tax-revenue-come-from-if-ai-replaces-workers.html",
-    "published_date": "2026-12-09T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-16T19:19:30.581866+00:00",
+    "fetched_at": "2026-12-17T15:39:13.927494+00:00",
     "date_precision": "day"
   }
 ]
