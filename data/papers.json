@@ -1,14 +1,28 @@
 [
   {
+    "title": "Dimensions of pacing proposals",
+    "authors": [
+      "Ajeya Cotra"
+    ],
+    "organization": "Ajeya Cotra",
+    "abstract": "It has been a bit over four months since ~1400 frontier AI company employees signed an open letter calling for “an international effort to develop the technical and governance tools needed to deliberately pace the frontier of automated AI development.” Since then, there have been a number of proposed governance systems for pacing: i.e., for restricting certain AI development activities in order to reduce the speed at which AI capabilities advance.",
+    "url": "https://www.planned-obsolescence.org/p/dimensions-of-pacing-proposals",
+    "published_date": "2026-12-18T15:02:16+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.planned-obsolescence.org/feed",
+    "fetched_at": "2026-12-18T15:38:03.003325+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Pretraining data can play a large role in misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-17T00:00:00+00:00",
+    "published_date": "2026-12-18T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-17T15:39:10.280611+00:00",
+    "fetched_at": "2026-12-18T15:38:04.302094+00:00",
     "date_precision": "month"
   },
   {
@@ -20,20 +34,8 @@
     "published_date": "2026-12-17T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-17T15:39:13.926513+00:00",
+    "fetched_at": "2026-12-18T15:38:08.394387+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-17T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-17T15:39:14.119379+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Current Research Threads in Agent Foundations at Resolution",
@@ -46,7 +48,7 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:05.920978+00:00",
+    "fetched_at": "2026-12-18T15:37:59.172687+00:00",
     "date_precision": "day"
   },
   {
@@ -60,7 +62,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-17T15:39:02.839385+00:00",
+    "fetched_at": "2026-12-18T15:37:55.630278+00:00",
     "date_precision": "day"
   },
   {
@@ -72,7 +74,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-17T15:39:13.926673+00:00",
+    "fetched_at": "2026-12-18T15:38:08.394589+00:00",
     "date_precision": "day"
   },
   {
@@ -84,7 +86,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-17T15:39:13.926826+00:00",
+    "fetched_at": "2026-12-18T15:38:08.394793+00:00",
     "date_precision": "day"
   },
   {
@@ -96,7 +98,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-17T15:39:13.926984+00:00",
+    "fetched_at": "2026-12-18T15:38:08.394995+00:00",
     "date_precision": "day"
   },
   {
@@ -108,7 +110,7 @@
     "published_date": "2026-12-15T19:46:13+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-17T15:39:14.118831+00:00",
+    "fetched_at": "2026-12-18T15:38:08.530636+00:00",
     "date_precision": "day"
   },
   {
@@ -122,7 +124,7 @@
     "published_date": "2026-12-15T18:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-17T15:39:03.485987+00:00",
+    "fetched_at": "2026-12-18T15:37:56.278058+00:00",
     "date_precision": "day"
   },
   {
@@ -131,12 +133,12 @@
       "METR"
     ],
     "organization": "METR",
-    "abstract": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). We evaluated 13 models as agents and 27 as monitors across 491 task pairs from SHUSHCAST and LinuxArena . We ended up evaluating ~367,000 (agent, monitor, task pair) combinations across four reasoning conditions, giving us 1.64 million observations ( Section 2.3 ). We fit a simple statistical model to estimate agent concealment and monitor detection abilities on a common scale, accounting for how difficult each side task is to conceal within its main task.",
+    "abstract": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). In a new paper , we evaluate 13 models as agents and 27 as monitors across 491 task pairs from SHUSHCAST and LinuxArena . We ended up evaluating ~367,000 (agent, monitor, task pair) combinations across four reasoning conditions, giving us 1.64 million observations ( Section 2.3 ).",
     "url": "https://metr.org/blog/2026-12-15-monitorability/",
     "published_date": "2026-12-15T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:07.744507+00:00",
+    "fetched_at": "2026-12-18T15:38:01.575460+00:00",
     "date_precision": "day"
   },
   {
@@ -148,7 +150,7 @@
     "published_date": "2026-12-15T03:56:09+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-17T15:39:14.119146+00:00",
+    "fetched_at": "2026-12-18T15:38:08.531042+00:00",
     "date_precision": "day"
   },
   {
@@ -160,7 +162,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-17T15:39:10.729290+00:00",
+    "fetched_at": "2026-12-18T15:38:04.846401+00:00",
     "date_precision": "day"
   },
   {
@@ -172,7 +174,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-17T15:39:11.481908+00:00",
+    "fetched_at": "2026-12-18T15:38:05.668565+00:00",
     "date_precision": "day"
   },
   {
@@ -186,7 +188,7 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-17T15:39:08.740721+00:00",
+    "fetched_at": "2026-12-18T15:38:02.522365+00:00",
     "date_precision": "day"
   },
   {
@@ -200,7 +202,7 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-17T15:39:02.715514+00:00",
+    "fetched_at": "2026-12-18T15:37:55.517773+00:00",
     "date_precision": "day"
   },
   {
@@ -214,7 +216,7 @@
     "published_date": "2026-12-14T15:53:24.093000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-17T15:39:18.442028+00:00",
+    "fetched_at": "2026-12-18T15:38:12.885992+00:00",
     "date_precision": "day"
   },
   {
@@ -228,7 +230,7 @@
     "published_date": "2026-12-12T14:06:06+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:05.921190+00:00",
+    "fetched_at": "2026-12-18T15:37:59.172952+00:00",
     "date_precision": "day"
   },
   {
@@ -242,7 +244,7 @@
     "published_date": "2026-12-11T16:51:10+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:05.921830+00:00",
+    "fetched_at": "2026-12-18T15:37:59.173705+00:00",
     "date_precision": "day"
   },
   {
@@ -256,7 +258,7 @@
     "published_date": "2026-12-11T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:07.744742+00:00",
+    "fetched_at": "2026-12-18T15:38:01.575764+00:00",
     "date_precision": "day"
   },
   {
@@ -270,73 +272,7 @@
     "published_date": "2026-12-11T02:00:19+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-17T15:39:02.715536+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Reconstructing molecular structures with AI",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "published_date": "2026-12-10T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-17T15:39:03.486262+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "The Stop AI Now (SAIN) Plan",
-    "authors": [
-      "David Scott Krueger"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international moratorium on frontier AI development. The most promising approach involves governing AI computing hardware. [1] The SAIN plan is meant to address the societal-scale risks of AI : not only loss of control and human extinction, but also human disempowerment, concentration of power, mass unemployment, mass surveillance, and facilitating the creation of destructive technologies. [2] These risks are becoming more severe as more powerful AI is developed. The SAIN Plan treats this situation as an emergency and is motivated by an understanding of the scope, depth, and urgency of these risks .",
-    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
-    "published_date": "2026-12-10T04:27:28+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-17T15:39:05.922209+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-    "url": "https://www.anthropic.com/news/risk-report-updates",
-    "published_date": "2026-12-10T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-17T15:39:02.839459+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Towards safer frontier AI development: our first technical best practices",
-    "authors": [],
-    "organization": "UK AISI",
-    "abstract": "Our first version of technical best practices cover monitoring, transparency on AI R&D acceleration and risk documentation for high-stakes activities.",
-    "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
-    "published_date": "2026-12-10T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.aisi.gov.uk/work",
-    "fetched_at": "2026-12-17T15:39:12.918733+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Reducing Insider Risk at Frontier AI Labs: Safeguarding Critical Assets While Preserving Workforce Productivity and Trust",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Dec 10, 2026 Frontier artificial intelligence labs must protect critical assets while preserving openness, productivity, and trust. The authors developed an insider risk model for these labs, designed around their unique risks, culture, and environment.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
-    "published_date": "2026-12-10T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-17T15:39:13.927494+00:00",
+    "fetched_at": "2026-12-18T15:37:55.517802+00:00",
     "date_precision": "day"
   }
 ]
