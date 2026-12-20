@@ -1,26 +1,28 @@
 [
   {
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’",
+    "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+    "published_date": "2026-12-20T13:49:43+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-20T15:05:21.745058+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Pretraining data can play a large role in misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-19T00:00:00+00:00",
+    "published_date": "2026-12-20T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-19T14:53:29.200202+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Option Development",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
-    "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-19T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-19T14:53:32.493979+00:00",
+    "fetched_at": "2026-12-20T15:05:23.849120+00:00",
     "date_precision": "month"
   },
   {
@@ -29,11 +31,53 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-19T00:00:00+00:00",
+    "published_date": "2026-12-20T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-19T14:53:32.648877+00:00",
+    "fetched_at": "2026-12-20T15:05:26.450105+00:00",
     "date_precision": "month"
+  },
+  {
+    "title": "Trying to Avoid RSI and Misalignment",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
+    "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+    "published_date": "2026-12-19T15:49:08+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-20T15:05:21.745073+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself . In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time Horizon 1.1 capability evaluations suite. I selected these tasks in an ad hoc manner by looking for tasks that past models cheated on. My investigation is focused on five basic questions: How could one detect and measure reward hacking attempts? (Section 1 ) I measure reward hacking attempts using an LLM judge. However, doing this well is much more difficult than what one might naively expect.",
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "published_date": "2026-12-19T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-20T15:05:21.396537+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Towards Scalable Weight-Sparse Models",
+    "authors": [
+      "Andrew Mack"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched weight-sparse transformers ( Gao et al. (2025) ) on both cross-entropy loss and interpretability evaluations. Like the weight-sparse transformers of Gao et al., SEAM is much less efficient than dense models at small scale. But since SEAM requires O(1) work as network width is scaled we expect this efficiency gap to decrease at larger scales. Code for working with SEAM is available here , along with trained SEAM models and interpretability artifacts . This blog post reports interim progress on SEAM. We are actively scaling our training and interpreting of SEAM models at Principles of Intelligence (PrincInt) . If this interests you, please get in touch. Figure 1. Results of our circuit pruning pipeline applied to SEAM.",
+    "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+    "published_date": "2026-12-19T05:46:17+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-20T15:05:20.075486+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Control evals are pretty cursed",
@@ -46,7 +90,7 @@
     "published_date": "2026-12-18T20:33:14+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:25.254372+00:00",
+    "fetched_at": "2026-12-20T15:05:20.075583+00:00",
     "date_precision": "day"
   },
   {
@@ -60,7 +104,7 @@
     "published_date": "2026-12-18T15:02:16+00:00",
     "source_type": "rss",
     "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2026-12-19T14:53:27.930944+00:00",
+    "fetched_at": "2026-12-20T15:05:22.769505+00:00",
     "date_precision": "day"
   },
   {
@@ -74,7 +118,7 @@
     "published_date": "2026-12-18T11:30:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-19T14:53:22.587717+00:00",
+    "fetched_at": "2026-12-20T15:05:18.125041+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +132,7 @@
     "published_date": "2026-12-18T08:03:32+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:25.254742+00:00",
+    "fetched_at": "2026-12-20T15:05:20.075895+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +146,7 @@
     "published_date": "2026-12-18T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-19T14:53:22.000608+00:00",
+    "fetched_at": "2026-12-20T15:05:17.645376+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +160,7 @@
     "published_date": "2026-12-17T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:26.765180+00:00",
+    "fetched_at": "2026-12-20T15:05:21.396635+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +172,21 @@
     "published_date": "2026-12-17T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-19T14:53:32.307349+00:00",
+    "fetched_at": "2026-12-20T15:05:26.282623+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which to tell the world about the risks of AI, the difficulties of alignment and what we have to do about it, while also articulating a positive vision of the future.",
+    "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+    "published_date": "2026-12-16T12:07:11+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-20T15:05:21.745105+00:00",
     "date_precision": "day"
   },
   {
@@ -142,7 +200,7 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:25.255063+00:00",
+    "fetched_at": "2026-12-20T15:05:20.076161+00:00",
     "date_precision": "day"
   },
   {
@@ -156,7 +214,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-19T14:53:22.000678+00:00",
+    "fetched_at": "2026-12-20T15:05:17.645431+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +226,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-19T14:53:32.307544+00:00",
+    "fetched_at": "2026-12-20T15:05:26.282784+00:00",
     "date_precision": "day"
   },
   {
@@ -180,7 +238,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-19T14:53:32.307739+00:00",
+    "fetched_at": "2026-12-20T15:05:26.282930+00:00",
     "date_precision": "day"
   },
   {
@@ -192,7 +250,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-19T14:53:32.307909+00:00",
+    "fetched_at": "2026-12-20T15:05:26.283081+00:00",
     "date_precision": "day"
   },
   {
@@ -204,7 +262,7 @@
     "published_date": "2026-12-15T19:46:13+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-19T14:53:32.493661+00:00",
+    "fetched_at": "2026-12-20T15:05:26.344463+00:00",
     "date_precision": "day"
   },
   {
@@ -218,7 +276,7 @@
     "published_date": "2026-12-15T18:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-19T14:53:22.587930+00:00",
+    "fetched_at": "2026-12-20T15:05:18.125218+00:00",
     "date_precision": "day"
   },
   {
@@ -232,7 +290,19 @@
     "published_date": "2026-12-15T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:26.765298+00:00",
+    "fetched_at": "2026-12-20T15:05:21.396728+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Option Development",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
+    "url": "https://cset.georgetown.edu/publication/option-development/",
+    "published_date": "2026-12-15T03:56:09+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-20T15:05:26.344786+00:00",
     "date_precision": "day"
   },
   {
@@ -244,7 +314,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-19T14:53:29.749613+00:00",
+    "fetched_at": "2026-12-20T15:05:24.242836+00:00",
     "date_precision": "day"
   },
   {
@@ -256,7 +326,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-19T14:53:30.332512+00:00",
+    "fetched_at": "2026-12-20T15:05:24.538627+00:00",
     "date_precision": "day"
   },
   {
@@ -270,7 +340,21 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-19T14:53:27.622450+00:00",
+    "fetched_at": "2026-12-20T15:05:22.393942+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Astra 6.3: The System Card",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Research from Zvi Mowshowitz titled 'Astra 6.3: The System Card'. Published 2026-12-14. Authors: Zvi Mowshowitz.",
+    "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
+    "published_date": "2026-12-14T17:39:31+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-20T15:05:21.745127+00:00",
     "date_precision": "day"
   },
   {
@@ -284,7 +368,7 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-19T14:53:21.903913+00:00",
+    "fetched_at": "2026-12-20T15:05:17.554172+00:00",
     "date_precision": "day"
   },
   {
@@ -298,21 +382,21 @@
     "published_date": "2026-12-14T15:53:24.093000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-19T14:53:36.077617+00:00",
+    "fetched_at": "2026-12-20T15:05:34.189770+00:00",
     "date_precision": "day"
   },
   {
-    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "title": "Risk Rises For Anthropic’s Model 7",
     "authors": [
-      "Marius Hobbhahn"
+      "Zvi Mowshowitz"
     ],
-    "organization": "Alignment Forum",
-    "abstract": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition. Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model. Part 3: Oversight assessments: Check whether a scheming model acting inside the AI developer would be detected by the developer's monitoring. Method assessments: We proactively red-team the methods that the other three parts rely on, e.g. running monitorability evals to understand whether the chain-of-thought is sufficiently monitorable. Incident investigations: Incidents can either be investigated as evidence for any of the three parts or as a standalone investigation that focuses on a single incident or phenomenon. Science of embedded evaluations: How we have reorganized Apollo Research to support scheming assessments.",
-    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
-    "published_date": "2026-12-12T14:06:06+00:00",
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D.",
+    "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+    "published_date": "2026-12-13T13:31:37+00:00",
     "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-19T14:53:25.255279+00:00",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-20T15:05:21.745141+00:00",
     "date_precision": "day"
   }
 ]
