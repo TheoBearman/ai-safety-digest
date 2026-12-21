@@ -1,16 +1,30 @@
 [
   {
-    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "title": "The next generation of game development",
     "authors": [
-      "Zvi Mowshowitz"
+      "OpenAI News"
     ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’",
-    "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
-    "published_date": "2026-12-20T13:49:43+00:00",
+    "organization": "OpenAI",
+    "abstract": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "published_date": "2026-12-21T05:44:00+00:00",
     "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-20T15:05:21.745058+00:00",
+    "source_url": "https://openai.com/news/rss.xml",
+    "fetched_at": "2026-12-21T18:40:59.970738+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Updating Claude’s constitution",
+    "authors": [
+      "Anthropic News"
+    ],
+    "organization": "Anthropic",
+    "abstract": "Research from Anthropic titled 'Updating Claude’s constitution'. Published 2026-12-21. Authors: Anthropic News.",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "published_date": "2026-12-21T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+    "fetched_at": "2026-12-21T18:40:59.132262+00:00",
     "date_precision": "day"
   },
   {
@@ -19,10 +33,22 @@
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-20T00:00:00+00:00",
+    "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-20T15:05:23.849120+00:00",
+    "fetched_at": "2026-12-21T18:41:07.819764+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+    "published_date": "2026-12-21T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-21T18:41:11.950230+00:00",
     "date_precision": "month"
   },
   {
@@ -31,25 +57,11 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-20T00:00:00+00:00",
+    "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-20T15:05:26.450105+00:00",
+    "fetched_at": "2026-12-21T18:41:12.121923+00:00",
     "date_precision": "month"
-  },
-  {
-    "title": "Trying to Avoid RSI and Misalignment",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
-    "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-    "published_date": "2026-12-19T15:49:08+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-20T15:05:21.745073+00:00",
-    "date_precision": "day"
   },
   {
     "title": "Five Basic Questions About Reward Hacking on METR Tasks",
@@ -62,7 +74,7 @@
     "published_date": "2026-12-19T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:21.396537+00:00",
+    "fetched_at": "2026-12-21T18:41:04.966719+00:00",
     "date_precision": "day"
   },
   {
@@ -76,7 +88,21 @@
     "published_date": "2026-12-19T05:46:17+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:20.075486+00:00",
+    "fetched_at": "2026-12-21T18:41:02.029048+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Evil Attractor States in LLMs",
+    "authors": [
+      "Matthew Korpman"
+    ],
+    "organization": "LessWrong",
+    "abstract": "Research from LessWrong titled 'Evil Attractor States in LLMs'. Published 2026-12-18. Authors: Matthew Korpman.",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "published_date": "2026-12-18T21:19:36.475000+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.lesswrong.com/graphql",
+    "fetched_at": "2026-12-21T18:41:14.545081+00:00",
     "date_precision": "day"
   },
   {
@@ -90,7 +116,7 @@
     "published_date": "2026-12-18T20:33:14+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:20.075583+00:00",
+    "fetched_at": "2026-12-21T18:41:02.029162+00:00",
     "date_precision": "day"
   },
   {
@@ -104,7 +130,7 @@
     "published_date": "2026-12-18T15:02:16+00:00",
     "source_type": "rss",
     "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2026-12-20T15:05:22.769505+00:00",
+    "fetched_at": "2026-12-21T18:41:06.650174+00:00",
     "date_precision": "day"
   },
   {
@@ -118,7 +144,7 @@
     "published_date": "2026-12-18T11:30:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-20T15:05:18.125041+00:00",
+    "fetched_at": "2026-12-21T18:40:59.970775+00:00",
     "date_precision": "day"
   },
   {
@@ -132,7 +158,7 @@
     "published_date": "2026-12-18T08:03:32+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:20.075895+00:00",
+    "fetched_at": "2026-12-21T18:41:02.029623+00:00",
     "date_precision": "day"
   },
   {
@@ -146,7 +172,7 @@
     "published_date": "2026-12-18T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-20T15:05:17.645376+00:00",
+    "fetched_at": "2026-12-21T18:40:59.132301+00:00",
     "date_precision": "day"
   },
   {
@@ -160,7 +186,7 @@
     "published_date": "2026-12-17T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:21.396635+00:00",
+    "fetched_at": "2026-12-21T18:41:04.966834+00:00",
     "date_precision": "day"
   },
   {
@@ -172,21 +198,7 @@
     "published_date": "2026-12-17T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-20T15:05:26.282623+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which to tell the world about the risks of AI, the difficulties of alignment and what we have to do about it, while also articulating a positive vision of the future.",
-    "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-    "published_date": "2026-12-16T12:07:11+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-20T15:05:21.745105+00:00",
+    "fetched_at": "2026-12-21T18:41:11.774686+00:00",
     "date_precision": "day"
   },
   {
@@ -200,7 +212,7 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:20.076161+00:00",
+    "fetched_at": "2026-12-21T18:41:02.030039+00:00",
     "date_precision": "day"
   },
   {
@@ -214,7 +226,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-20T15:05:17.645431+00:00",
+    "fetched_at": "2026-12-21T18:40:59.132369+00:00",
     "date_precision": "day"
   },
   {
@@ -226,7 +238,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-20T15:05:26.282784+00:00",
+    "fetched_at": "2026-12-21T18:41:11.774933+00:00",
     "date_precision": "day"
   },
   {
@@ -238,7 +250,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-20T15:05:26.282930+00:00",
+    "fetched_at": "2026-12-21T18:41:11.775180+00:00",
     "date_precision": "day"
   },
   {
@@ -250,7 +262,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-20T15:05:26.283081+00:00",
+    "fetched_at": "2026-12-21T18:41:11.775428+00:00",
     "date_precision": "day"
   },
   {
@@ -262,7 +274,7 @@
     "published_date": "2026-12-15T19:46:13+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-20T15:05:26.344463+00:00",
+    "fetched_at": "2026-12-21T18:41:11.949378+00:00",
     "date_precision": "day"
   },
   {
@@ -276,7 +288,7 @@
     "published_date": "2026-12-15T18:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-20T15:05:18.125218+00:00",
+    "fetched_at": "2026-12-21T18:40:59.971049+00:00",
     "date_precision": "day"
   },
   {
@@ -290,7 +302,7 @@
     "published_date": "2026-12-15T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-20T15:05:21.396728+00:00",
+    "fetched_at": "2026-12-21T18:41:04.966973+00:00",
     "date_precision": "day"
   },
   {
@@ -302,7 +314,7 @@
     "published_date": "2026-12-15T03:56:09+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-20T15:05:26.344786+00:00",
+    "fetched_at": "2026-12-21T18:41:11.949890+00:00",
     "date_precision": "day"
   },
   {
@@ -314,7 +326,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-20T15:05:24.242836+00:00",
+    "fetched_at": "2026-12-21T18:41:08.364799+00:00",
     "date_precision": "day"
   },
   {
@@ -326,7 +338,7 @@
     "published_date": "2026-12-15T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-20T15:05:24.538627+00:00",
+    "fetched_at": "2026-12-21T18:41:09.443669+00:00",
     "date_precision": "day"
   },
   {
@@ -340,21 +352,7 @@
     "published_date": "2026-12-14T21:30:44+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-20T15:05:22.393942+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Astra 6.3: The System Card",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Research from Zvi Mowshowitz titled 'Astra 6.3: The System Card'. Published 2026-12-14. Authors: Zvi Mowshowitz.",
-    "url": "https://thezvi.substack.com/p/astra-63-the-system-card",
-    "published_date": "2026-12-14T17:39:31+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-20T15:05:21.745127+00:00",
+    "fetched_at": "2026-12-21T18:41:06.220165+00:00",
     "date_precision": "day"
   },
   {
@@ -368,7 +366,7 @@
     "published_date": "2026-12-14T17:01:03+00:00",
     "source_type": "rss",
     "source_url": "https://www.microsoft.com/en-us/research/feed/",
-    "fetched_at": "2026-12-20T15:05:17.554172+00:00",
+    "fetched_at": "2026-12-21T18:40:58.975866+00:00",
     "date_precision": "day"
   },
   {
@@ -382,21 +380,7 @@
     "published_date": "2026-12-14T15:53:24.093000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-20T15:05:34.189770+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Risk Rises For Anthropic’s Model 7",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&amp;D.",
-    "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-    "published_date": "2026-12-13T13:31:37+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-20T15:05:21.745141+00:00",
+    "fetched_at": "2026-12-21T18:41:14.545086+00:00",
     "date_precision": "day"
   }
 ]
