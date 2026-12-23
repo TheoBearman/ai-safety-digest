@@ -1,5 +1,69 @@
 [
   {
+    "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+    "authors": [
+      "Buck"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update : Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for public discourse about how well alignment is going. I really want that discourse to happen. I think that the evidence here is confusing.",
+    "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+    "published_date": "2026-12-23T03:38:42+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-23T16:21:10.997273+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Pretraining data can play a large role in misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-23T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-23T16:21:16.450577+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Breaking Through",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
+    "url": "https://cset.georgetown.edu/publication/breaking-through/",
+    "published_date": "2026-12-23T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-23T16:21:20.091030+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Automated Auditing",
+    "authors": [],
+    "organization": "GovAI",
+    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
+    "url": "https://www.governance.ai/research-paper/automated-auditing",
+    "published_date": "2026-12-23T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.governance.ai/research",
+    "fetched_at": "2026-12-23T16:21:20.201984+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+    "published_date": "2026-12-22T21:29:01+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-23T16:21:13.345513+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Bringing real-time security oversight to AI agents",
     "authors": [
       "Google DeepMind News"
@@ -10,7 +74,35 @@
     "published_date": "2026-12-22T14:02:46+00:00",
     "source_type": "rss",
     "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-22T16:30:52.956365+00:00",
+    "fetched_at": "2026-12-23T16:21:08.903061+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Executive summary Overview Between October 8 and December 11, 2026, two METR 1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "published_date": "2026-12-22T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-23T16:21:12.897047+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "authors": [
+      "METR"
+    ],
+    "organization": "METR",
+    "abstract": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "published_date": "2026-12-22T08:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://metr.org/feed.xml",
+    "fetched_at": "2026-12-23T16:21:12.902190+00:00",
     "date_precision": "day"
   },
   {
@@ -24,20 +116,8 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:58.311641+00:00",
+    "fetched_at": "2026-12-23T16:21:12.902272+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Pretraining data can play a large role in misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-22T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-22T16:31:01.153976+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Featuredposts",
@@ -48,7 +128,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-22T16:31:02.503596+00:00",
+    "fetched_at": "2026-12-23T16:21:17.438691+00:00",
     "date_precision": "day"
   },
   {
@@ -60,44 +140,8 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-22T16:31:04.828236+00:00",
+    "fetched_at": "2026-12-23T16:21:20.008217+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Breaking Through",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
-    "url": "https://cset.georgetown.edu/publication/breaking-through/",
-    "published_date": "2026-12-22T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-22T16:31:05.023766+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-22T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-22T16:31:05.024490+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Automated Auditing",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
-    "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-22T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-22T16:31:05.229998+00:00",
-    "date_precision": "month"
   },
   {
     "title": "The next generation of game development",
@@ -110,7 +154,7 @@
     "published_date": "2026-12-21T05:44:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-22T16:30:54.212332+00:00",
+    "fetched_at": "2026-12-23T16:21:10.090871+00:00",
     "date_precision": "day"
   },
   {
@@ -124,7 +168,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-22T16:30:53.527079+00:00",
+    "fetched_at": "2026-12-23T16:21:09.550930+00:00",
     "date_precision": "day"
   },
   {
@@ -138,7 +182,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-22T16:30:53.527119+00:00",
+    "fetched_at": "2026-12-23T16:21:09.550954+00:00",
     "date_precision": "day"
   },
   {
@@ -152,7 +196,35 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-22T16:30:53.527156+00:00",
+    "fetched_at": "2026-12-23T16:21:09.550977+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’",
+    "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+    "published_date": "2026-12-20T13:49:43+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-23T16:21:13.345541+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Trying to Avoid RSI and Misalignment",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
+    "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+    "published_date": "2026-12-19T15:49:08+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-23T16:21:13.345552+00:00",
     "date_precision": "day"
   },
   {
@@ -166,7 +238,7 @@
     "published_date": "2026-12-19T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:58.313133+00:00",
+    "fetched_at": "2026-12-23T16:21:12.903274+00:00",
     "date_precision": "day"
   },
   {
@@ -180,7 +252,7 @@
     "published_date": "2026-12-19T05:46:17+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:56.159645+00:00",
+    "fetched_at": "2026-12-23T16:21:10.998273+00:00",
     "date_precision": "day"
   },
   {
@@ -194,7 +266,7 @@
     "published_date": "2026-12-18T21:19:36.475000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-22T16:31:08.215060+00:00",
+    "fetched_at": "2026-12-23T16:21:23.328931+00:00",
     "date_precision": "day"
   },
   {
@@ -208,7 +280,7 @@
     "published_date": "2026-12-18T20:33:14+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:56.159763+00:00",
+    "fetched_at": "2026-12-23T16:21:10.998349+00:00",
     "date_precision": "day"
   },
   {
@@ -222,7 +294,7 @@
     "published_date": "2026-12-18T15:02:16+00:00",
     "source_type": "rss",
     "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2026-12-22T16:30:59.699359+00:00",
+    "fetched_at": "2026-12-23T16:21:14.775260+00:00",
     "date_precision": "day"
   },
   {
@@ -236,7 +308,7 @@
     "published_date": "2026-12-18T11:30:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-22T16:30:54.212420+00:00",
+    "fetched_at": "2026-12-23T16:21:10.090927+00:00",
     "date_precision": "day"
   },
   {
@@ -250,7 +322,7 @@
     "published_date": "2026-12-18T08:03:32+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:56.160231+00:00",
+    "fetched_at": "2026-12-23T16:21:10.998676+00:00",
     "date_precision": "day"
   },
   {
@@ -264,7 +336,7 @@
     "published_date": "2026-12-18T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-22T16:30:53.527184+00:00",
+    "fetched_at": "2026-12-23T16:21:09.550993+00:00",
     "date_precision": "day"
   },
   {
@@ -278,7 +350,7 @@
     "published_date": "2026-12-17T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:58.313242+00:00",
+    "fetched_at": "2026-12-23T16:21:12.903357+00:00",
     "date_precision": "day"
   },
   {
@@ -290,7 +362,21 @@
     "published_date": "2026-12-17T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-22T16:31:04.828443+00:00",
+    "fetched_at": "2026-12-23T16:21:20.008358+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which to tell the world about the risks of AI, the difficulties of alignment and what we have to do about it, while also articulating a positive vision of the future.",
+    "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+    "published_date": "2026-12-16T12:07:11+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-23T16:21:13.345587+00:00",
     "date_precision": "day"
   },
   {
@@ -304,7 +390,7 @@
     "published_date": "2026-12-16T01:19:29+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:56.160671+00:00",
+    "fetched_at": "2026-12-23T16:21:10.998947+00:00",
     "date_precision": "day"
   },
   {
@@ -318,7 +404,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-22T16:30:53.527249+00:00",
+    "fetched_at": "2026-12-23T16:21:09.551039+00:00",
     "date_precision": "day"
   },
   {
@@ -330,7 +416,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-22T16:31:04.828649+00:00",
+    "fetched_at": "2026-12-23T16:21:20.008523+00:00",
     "date_precision": "day"
   },
   {
@@ -342,7 +428,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-22T16:31:04.828848+00:00",
+    "fetched_at": "2026-12-23T16:21:20.008671+00:00",
     "date_precision": "day"
   },
   {
@@ -354,71 +440,7 @@
     "published_date": "2026-12-16T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-22T16:31:04.829049+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Dynamic Weird Machine Programming",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "published_date": "2026-12-15T18:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-22T16:30:54.212705+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). In a new paper , we evaluate 13 models as agents and 27 as monitors across 491 task pairs from SHUSHCAST and LinuxArena . We ended up evaluating ~367,000 (agent, monitor, task pair) combinations across four reasoning conditions, giving us 1.64 million observations ( Section 2.3 ).",
-    "url": "https://metr.org/blog/2026-12-15-monitorability/",
-    "published_date": "2026-12-15T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-22T16:30:58.313396+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Option Development",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
-    "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-15T03:56:09+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-22T16:31:05.024184+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Gemini Decision 2: A frontier decision model",
-    "authors": [],
-    "organization": "Google DeepMind",
-    "abstract": "Research from Google DeepMind titled 'Gemini Decision 2: A frontier decision model'. Published 2026-12-15.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-    "published_date": "2026-12-15T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-22T16:31:01.586353+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Winter School on Mechanistic Estimation for Neural Networks",
-    "authors": [],
-    "organization": "ARC",
-    "abstract": "The Alignment Research Center and the Mathematical AI Safety Institute (MAISI) are co-organizing a Winter School on Mechanistic Estimation for Neural Networks from February 16th to 19th, 2027 at the Simons Laufer…»",
-    "url": "https://www.alignment.org/blog/winter-school-on-mechanistic-estimation-for-neural-networks/",
-    "published_date": "2026-12-15T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.alignment.org/blog/",
-    "fetched_at": "2026-12-22T16:31:02.614621+00:00",
+    "fetched_at": "2026-12-23T16:21:20.008823+00:00",
     "date_precision": "day"
   }
 ]
