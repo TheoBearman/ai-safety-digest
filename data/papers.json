@@ -1,5 +1,41 @@
 [
   {
+    "title": "Pretraining data can play a large role in misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-24T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-24T16:10:48.405028+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Breaking Through",
+    "authors": [],
+    "organization": "CSET",
+    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
+    "url": "https://cset.georgetown.edu/publication/breaking-through/",
+    "published_date": "2026-12-24T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://cset.georgetown.edu/publications/",
+    "fetched_at": "2026-12-24T16:10:53.779296+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Automated Auditing",
+    "authors": [],
+    "organization": "GovAI",
+    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
+    "url": "https://www.governance.ai/research-paper/automated-auditing",
+    "published_date": "2026-12-24T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.governance.ai/research",
+    "fetched_at": "2026-12-24T16:10:53.980167+00:00",
+    "date_precision": "month"
+  },
+  {
     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
     "authors": [
       "Buck"
@@ -10,57 +46,35 @@
     "published_date": "2026-12-23T03:38:42+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:10.997273+00:00",
+    "fetched_at": "2026-12-24T16:10:43.255624+00:00",
     "date_precision": "day"
   },
   {
-    "title": "Pretraining data can play a large role in misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-23T16:21:16.450577+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Breaking Through",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
-    "url": "https://cset.georgetown.edu/publication/breaking-through/",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-23T16:21:20.091030+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Automated Auditing",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
-    "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-23T16:21:20.201984+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+    "title": "Animating worlds",
     "authors": [
-      "Zvi Mowshowitz"
+      "OpenAI News"
     ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
-    "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
-    "published_date": "2026-12-22T21:29:01+00:00",
+    "organization": "OpenAI",
+    "abstract": "Research from OpenAI titled 'Animating worlds'. Published 2026-12-23. Authors: OpenAI News.",
+    "url": "https://openai.com/index/animating-worlds",
+    "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-23T16:21:13.345513+00:00",
+    "source_url": "https://openai.com/news/rss.xml",
+    "fetched_at": "2026-12-24T16:10:41.813748+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "″[Paper] Chain-of-Thought Controllability Evaluations are Underelicited” by Sebastian Prasanna, Arun Jose",
+    "authors": [
+      "Redwood Research Blog"
+    ],
+    "organization": "Redwood Research",
+    "abstract": "Subtitle: Developers should apply and report elicitation procedures for CoT controllability. Arun wrote an earlier post about similar results here. CoT controllability is measured by testing whether models can follow constraints on the form of their reasoning (e.g., writing only in lowercase). We published a paper showing that CoT controllability evals are substantially underelicited: simple prompting and training techniques dramatically increase controllability scores for some models (e.g. prompting Kimi K3: 5% -&gt; 46%). Our results suggest that developers should apply and report elicitation procedures for CoT controllability and other safety-relevant capabilities. Notably, OpenAI system cards do not report CoT controllability evals with any elicitation. Anthropic reported Fable 5.2's controllability using a prompt optimized on Sonnet 5.5, not on Fable itself. GDM last reported controllability numbers with any elicitation for Gemini 4 Argon (3 models ago).",
+    "url": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability",
+    "published_date": "2026-12-23T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://feeds.type3.audio/redwood-research.rss",
+    "fetched_at": "2026-12-24T16:10:42.610195+00:00",
     "date_precision": "day"
   },
   {
@@ -74,7 +88,7 @@
     "published_date": "2026-12-22T14:02:46+00:00",
     "source_type": "rss",
     "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-23T16:21:08.903061+00:00",
+    "fetched_at": "2026-12-24T16:10:40.615144+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +102,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:12.897047+00:00",
+    "fetched_at": "2026-12-24T16:10:45.619314+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +116,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:12.902190+00:00",
+    "fetched_at": "2026-12-24T16:10:45.625064+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +130,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:12.902272+00:00",
+    "fetched_at": "2026-12-24T16:10:45.625144+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +142,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-23T16:21:17.438691+00:00",
+    "fetched_at": "2026-12-24T16:10:50.064138+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +154,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-23T16:21:20.008217+00:00",
+    "fetched_at": "2026-12-24T16:10:53.484633+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +168,7 @@
     "published_date": "2026-12-21T05:44:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-23T16:21:10.090871+00:00",
+    "fetched_at": "2026-12-24T16:10:41.813911+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +182,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-23T16:21:09.550930+00:00",
+    "fetched_at": "2026-12-24T16:10:41.195094+00:00",
     "date_precision": "day"
   },
   {
@@ -182,7 +196,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-23T16:21:09.550954+00:00",
+    "fetched_at": "2026-12-24T16:10:41.195122+00:00",
     "date_precision": "day"
   },
   {
@@ -196,35 +210,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-23T16:21:09.550977+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’",
-    "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
-    "published_date": "2026-12-20T13:49:43+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-23T16:21:13.345541+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Trying to Avoid RSI and Misalignment",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing &#8216;full recursive self-improvement.&#8217;",
-    "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-    "published_date": "2026-12-19T15:49:08+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-23T16:21:13.345552+00:00",
+    "fetched_at": "2026-12-24T16:10:41.195150+00:00",
     "date_precision": "day"
   },
   {
@@ -238,7 +224,7 @@
     "published_date": "2026-12-19T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:12.903274+00:00",
+    "fetched_at": "2026-12-24T16:10:45.626376+00:00",
     "date_precision": "day"
   },
   {
@@ -252,7 +238,7 @@
     "published_date": "2026-12-19T05:46:17+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:10.998273+00:00",
+    "fetched_at": "2026-12-24T16:10:43.256861+00:00",
     "date_precision": "day"
   },
   {
@@ -266,7 +252,7 @@
     "published_date": "2026-12-18T21:19:36.475000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-23T16:21:23.328931+00:00",
+    "fetched_at": "2026-12-24T16:10:56.836036+00:00",
     "date_precision": "day"
   },
   {
@@ -280,7 +266,7 @@
     "published_date": "2026-12-18T20:33:14+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:10.998349+00:00",
+    "fetched_at": "2026-12-24T16:10:43.256977+00:00",
     "date_precision": "day"
   },
   {
@@ -294,7 +280,7 @@
     "published_date": "2026-12-18T15:02:16+00:00",
     "source_type": "rss",
     "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2026-12-23T16:21:14.775260+00:00",
+    "fetched_at": "2026-12-24T16:10:47.232765+00:00",
     "date_precision": "day"
   },
   {
@@ -308,7 +294,7 @@
     "published_date": "2026-12-18T11:30:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-23T16:21:10.090927+00:00",
+    "fetched_at": "2026-12-24T16:10:41.813974+00:00",
     "date_precision": "day"
   },
   {
@@ -322,7 +308,7 @@
     "published_date": "2026-12-18T08:03:32+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:10.998676+00:00",
+    "fetched_at": "2026-12-24T16:10:43.257364+00:00",
     "date_precision": "day"
   },
   {
@@ -336,7 +322,7 @@
     "published_date": "2026-12-18T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-23T16:21:09.550993+00:00",
+    "fetched_at": "2026-12-24T16:10:41.195170+00:00",
     "date_precision": "day"
   },
   {
@@ -350,7 +336,7 @@
     "published_date": "2026-12-17T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:12.903357+00:00",
+    "fetched_at": "2026-12-24T16:10:45.626460+00:00",
     "date_precision": "day"
   },
   {
@@ -362,85 +348,7 @@
     "published_date": "2026-12-17T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-23T16:21:20.008358+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which to tell the world about the risks of AI, the difficulties of alignment and what we have to do about it, while also articulating a positive vision of the future.",
-    "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-    "published_date": "2026-12-16T12:07:11+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-23T16:21:13.345587+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Current Research Threads in Agent Foundations at Resolution",
-    "authors": [
-      "SamEisenstat"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolution needs a theory of minds. Engineering might lag behind or jump ahead of theoretical insight. In the case of steam, the Carnot engine and the laws of thermodynamics lagged significantly behind the technologies they explained. The AI revolution is similar: theoretical understanding is lagging behind engineering progress. This is dangerous, as the risks involved in this technology are significant. Thinking about AI often involves concepts like belief, value, observation, and decision, which are based on an analogy between AI and human minds.",
-    "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
-    "published_date": "2026-12-16T01:19:29+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-23T16:21:10.998947+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Advancing the Model Hardware Standard with Arm",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-23T16:21:09.551039+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Mapping the terrain of AI in research: A rapid review of the literature to inform the design of the 2026 National AI in Research Survey in the UK",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Dec 16, 2026 Commissioned by the UK Metascience Unit, RAND Europe’s rapid literature review examines AI adoption, researcher attitudes and potential impacts across research. Its 12 findings helped shape the UK’s inaugural National AI in Research Survey in 2026.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA5216-1.html",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-23T16:21:20.008523+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Mapping the terrain of AI in research: Findings from the 2026 National AI in Research Survey in the UK",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Dec 16, 2026 The UK National AI in Research Survey provides a first UK-wide baseline of how researchers use AI, what shapes uptake, and its perceived impacts. Based on 3,545 responses, it will inform policy for responsible, effective AI use in research.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA5216-2.html",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-23T16:21:20.008671+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Mapping the terrain of AI in research",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Project Dec 16, 2026 RAND Europe administered, analysed and reported on the first ‘National AI in Research survey’ in the UK.",
-    "url": "https://www.rand.org/randeurope/research/projects/2026/ai-in-research-mapping-adoption-attitudes-and-impact-in-the-uk.html",
-    "published_date": "2026-12-16T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-23T16:21:20.008823+00:00",
+    "fetched_at": "2026-12-24T16:10:53.484778+00:00",
     "date_precision": "day"
   }
 ]
