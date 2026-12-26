@@ -5,22 +5,22 @@
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-25T00:00:00+00:00",
+    "published_date": "2026-12-26T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-25T16:18:04.338092+00:00",
+    "fetched_at": "2026-12-26T15:33:16.474310+00:00",
     "date_precision": "month"
   },
   {
-    "title": "Legal Limitations on the Use of Export Controls for AI Models",
+    "title": "Breaking Through",
     "authors": [],
     "organization": "CSET",
-    "abstract": "Can export controls be used to restrict the distribution of AI model weights and outputs? What are the limits on the government’s legal authorities to control model assets? This report examines the legal regime governing export controls, including regulatory, statutory, and constitutional limits.",
-    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
-    "published_date": "2026-12-25T00:00:00+00:00",
+    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
+    "url": "https://cset.georgetown.edu/publication/breaking-through/",
+    "published_date": "2026-12-26T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-25T16:18:05.986080+00:00",
+    "fetched_at": "2026-12-26T15:33:20.350012+00:00",
     "date_precision": "month"
   },
   {
@@ -29,10 +29,10 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-25T00:00:00+00:00",
+    "published_date": "2026-12-26T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-25T16:18:06.098644+00:00",
+    "fetched_at": "2026-12-26T15:33:20.482136+00:00",
     "date_precision": "month"
   },
   {
@@ -46,7 +46,7 @@
     "published_date": "2026-12-23T22:02:59+00:00",
     "source_type": "rss",
     "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-25T16:18:02.032224+00:00",
+    "fetched_at": "2026-12-26T15:33:13.790265+00:00",
     "date_precision": "day"
   },
   {
@@ -60,7 +60,7 @@
     "published_date": "2026-12-23T03:38:42+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-25T16:17:59.921544+00:00",
+    "fetched_at": "2026-12-26T15:33:11.554020+00:00",
     "date_precision": "day"
   },
   {
@@ -74,7 +74,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-25T16:17:59.218885+00:00",
+    "fetched_at": "2026-12-26T15:33:10.685901+00:00",
     "date_precision": "day"
   },
   {
@@ -88,7 +88,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-25T16:17:59.623174+00:00",
+    "fetched_at": "2026-12-26T15:33:11.147842+00:00",
     "date_precision": "day"
   },
   {
@@ -102,7 +102,7 @@
     "published_date": "2026-12-22T21:29:01+00:00",
     "source_type": "rss",
     "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-25T16:18:02.032236+00:00",
+    "fetched_at": "2026-12-26T15:33:13.790278+00:00",
     "date_precision": "day"
   },
   {
@@ -116,7 +116,7 @@
     "published_date": "2026-12-22T14:02:46+00:00",
     "source_type": "rss",
     "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-25T16:17:58.436078+00:00",
+    "fetched_at": "2026-12-26T15:33:09.225805+00:00",
     "date_precision": "day"
   },
   {
@@ -130,7 +130,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-25T16:18:01.636732+00:00",
+    "fetched_at": "2026-12-26T15:33:13.335009+00:00",
     "date_precision": "day"
   },
   {
@@ -144,7 +144,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-25T16:18:01.641945+00:00",
+    "fetched_at": "2026-12-26T15:33:13.340128+00:00",
     "date_precision": "day"
   },
   {
@@ -158,7 +158,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-25T16:18:01.642023+00:00",
+    "fetched_at": "2026-12-26T15:33:13.340207+00:00",
     "date_precision": "day"
   },
   {
@@ -170,7 +170,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-25T16:18:04.865523+00:00",
+    "fetched_at": "2026-12-26T15:33:17.447767+00:00",
     "date_precision": "day"
   },
   {
@@ -182,7 +182,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-25T16:18:05.907593+00:00",
+    "fetched_at": "2026-12-26T15:33:20.272846+00:00",
     "date_precision": "day"
   },
   {
@@ -196,7 +196,7 @@
     "published_date": "2026-12-21T05:44:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-25T16:17:59.219008+00:00",
+    "fetched_at": "2026-12-26T15:33:10.686025+00:00",
     "date_precision": "day"
   },
   {
@@ -210,7 +210,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-25T16:17:58.725306+00:00",
+    "fetched_at": "2026-12-26T15:33:09.814620+00:00",
     "date_precision": "day"
   },
   {
@@ -224,7 +224,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-25T16:17:58.725336+00:00",
+    "fetched_at": "2026-12-26T15:33:09.814645+00:00",
     "date_precision": "day"
   },
   {
@@ -238,7 +238,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-25T16:17:58.725365+00:00",
+    "fetched_at": "2026-12-26T15:33:09.814668+00:00",
     "date_precision": "day"
   },
   {
@@ -252,7 +252,7 @@
     "published_date": "2026-12-20T13:49:43+00:00",
     "source_type": "rss",
     "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-25T16:18:02.032259+00:00",
+    "fetched_at": "2026-12-26T15:33:13.790299+00:00",
     "date_precision": "day"
   },
   {
@@ -266,7 +266,7 @@
     "published_date": "2026-12-19T15:49:08+00:00",
     "source_type": "rss",
     "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-25T16:18:02.032271+00:00",
+    "fetched_at": "2026-12-26T15:33:13.790309+00:00",
     "date_precision": "day"
   },
   {
@@ -280,7 +280,7 @@
     "published_date": "2026-12-19T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-25T16:18:01.643042+00:00",
+    "fetched_at": "2026-12-26T15:33:13.341244+00:00",
     "date_precision": "day"
   },
   {
@@ -294,91 +294,7 @@
     "published_date": "2026-12-19T05:46:17+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-25T16:17:59.922572+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Evil Attractor States in LLMs",
-    "authors": [
-      "Matthew Korpman"
-    ],
-    "organization": "LessWrong",
-    "abstract": "Research from LessWrong titled 'Evil Attractor States in LLMs'. Published 2026-12-18. Authors: Matthew Korpman.",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "published_date": "2026-12-18T21:19:36.475000+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-25T16:18:07.567332+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Control evals are pretty cursed",
-    "authors": [
-      "Charlie Griffin"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols. It's mostly a bid to be clear about how weak the evidence is for justifying safety. System cards from all major labs test monitors against examples of misalignment generated by “ AI Control ”-style evals: thousands of independent runs of proxy attackers acting in a simulation to enact verifiable mock harm . In contrast, the misalignment monitors need to catch arise through a very different process: rare events across billions of agent runs, with agents interacting with each other in the real world , causing harms we may not have anticipated .",
-    "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
-    "published_date": "2026-12-18T20:33:14+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-25T16:17:59.922647+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Dimensions of pacing proposals",
-    "authors": [
-      "Ajeya Cotra"
-    ],
-    "organization": "Ajeya Cotra",
-    "abstract": "It has been a bit over four months since ~1400 frontier AI company employees signed an open letter calling for “an international effort to develop the technical and governance tools needed to deliberately pace the frontier of automated AI development.” Since then, there have been a number of proposed governance systems for pacing: i.e., for restricting certain AI development activities in order to reduce the speed at which AI capabilities advance.",
-    "url": "https://www.planned-obsolescence.org/p/dimensions-of-pacing-proposals",
-    "published_date": "2026-12-18T15:02:16+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2026-12-25T16:18:03.115160+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "published_date": "2026-12-18T11:30:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-25T16:17:59.219057+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Open-sourcing replications of 12 system card alignment evaluations",
-    "authors": [
-      "Lawrence Feng"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of prosaic misbehavior: dishonesty, deception, fabrication, and overeagerness. Each of the evaluations is heavily inspired by evaluations found in the system cards of frontier models. We hope researchers will use these evaluations to study alignment interventions, generalization, and evaluation awareness, for example. Out of curiosity, we combined each model’s performance on our 12 evaluations into one score using a method similar to Epoch AI’s ECI (details in Appendix A). The combined score is no more than a summary of how the models we tested compare on our evaluations; it is neither a leaderboard nor something we intend to maintain. Performance on our 12 alignment evaluations over time. The combined score (higher is better) against each model’s release date, one line per developer.",
-    "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-    "published_date": "2026-12-18T08:03:32+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-25T16:17:59.922971+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Expanding our safeguards on AI research",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "published_date": "2026-12-18T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-25T16:17:58.725390+00:00",
+    "fetched_at": "2026-12-26T15:33:11.555032+00:00",
     "date_precision": "day"
   }
 ]
