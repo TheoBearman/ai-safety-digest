@@ -1,26 +1,14 @@
 [
   {
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "authors": [],
-    "organization": "Google DeepMind",
-    "abstract": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "published_date": "2026-12-27T14:50:31.082052+00:00",
-    "source_type": "scrape",
-    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-27T15:54:58.840862+00:00",
-    "date_precision": "day"
-  },
-  {
     "title": "Pretraining data can play a large role in misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-27T00:00:00+00:00",
+    "published_date": "2026-12-28T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-27T15:54:58.008826+00:00",
+    "fetched_at": "2026-12-28T19:50:19.094106+00:00",
     "date_precision": "month"
   },
   {
@@ -29,10 +17,10 @@
     "organization": "CSET",
     "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
     "url": "https://cset.georgetown.edu/publication/breaking-through/",
-    "published_date": "2026-12-27T00:00:00+00:00",
+    "published_date": "2026-12-28T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-27T15:55:01.767976+00:00",
+    "fetched_at": "2026-12-28T19:50:21.882812+00:00",
     "date_precision": "month"
   },
   {
@@ -41,10 +29,10 @@
     "organization": "CSET",
     "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
     "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-27T00:00:00+00:00",
+    "published_date": "2026-12-28T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-27T15:55:01.768474+00:00",
+    "fetched_at": "2026-12-28T19:50:21.883036+00:00",
     "date_precision": "month"
   },
   {
@@ -53,11 +41,37 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-27T00:00:00+00:00",
+    "published_date": "2026-12-28T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-27T15:55:01.985384+00:00",
+    "fetched_at": "2026-12-28T19:50:22.111702+00:00",
     "date_precision": "month"
+  },
+  {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "authors": [],
+    "organization": "Google DeepMind",
+    "abstract": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "published_date": "2026-12-27T14:50:31.082052+00:00",
+    "source_type": "scrape",
+    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
+    "fetched_at": "2026-12-28T19:50:19.518831+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
+    "authors": [
+      "Aaron_Scher"
+    ],
+    "organization": "LessWrong",
+    "abstract": "Research from LessWrong titled 'Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.'. Published 2026-12-23. Authors: Aaron_Scher.",
+    "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t",
+    "published_date": "2026-12-23T18:58:09.731000+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.lesswrong.com/graphql",
+    "fetched_at": "2026-12-28T19:50:25.103470+00:00",
+    "date_precision": "day"
   },
   {
     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
@@ -70,7 +84,7 @@
     "published_date": "2026-12-23T03:38:42+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-27T15:54:51.906805+00:00",
+    "fetched_at": "2026-12-28T19:50:15.421510+00:00",
     "date_precision": "day"
   },
   {
@@ -84,7 +98,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-27T15:54:48.735014+00:00",
+    "fetched_at": "2026-12-28T19:50:14.067536+00:00",
     "date_precision": "day"
   },
   {
@@ -98,7 +112,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-27T15:54:49.683736+00:00",
+    "fetched_at": "2026-12-28T19:50:14.953393+00:00",
     "date_precision": "day"
   },
   {
@@ -112,7 +126,7 @@
     "published_date": "2026-12-22T14:02:46+00:00",
     "source_type": "rss",
     "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-27T15:54:47.352276+00:00",
+    "fetched_at": "2026-12-28T19:50:12.676872+00:00",
     "date_precision": "day"
   },
   {
@@ -126,7 +140,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-27T15:54:55.045747+00:00",
+    "fetched_at": "2026-12-28T19:50:16.941290+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +154,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-27T15:54:55.053214+00:00",
+    "fetched_at": "2026-12-28T19:50:16.945168+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +168,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-27T15:54:55.053336+00:00",
+    "fetched_at": "2026-12-28T19:50:16.945229+00:00",
     "date_precision": "day"
   },
   {
@@ -166,7 +180,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-27T15:54:59.713563+00:00",
+    "fetched_at": "2026-12-28T19:50:19.931270+00:00",
     "date_precision": "day"
   },
   {
@@ -178,7 +192,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-27T15:55:01.611863+00:00",
+    "fetched_at": "2026-12-28T19:50:21.676200+00:00",
     "date_precision": "day"
   },
   {
@@ -192,7 +206,7 @@
     "published_date": "2026-12-21T05:44:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-27T15:54:48.735213+00:00",
+    "fetched_at": "2026-12-28T19:50:14.067641+00:00",
     "date_precision": "day"
   },
   {
@@ -206,7 +220,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-27T15:54:47.827067+00:00",
+    "fetched_at": "2026-12-28T19:50:13.645827+00:00",
     "date_precision": "day"
   },
   {
@@ -220,7 +234,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-27T15:54:47.827106+00:00",
+    "fetched_at": "2026-12-28T19:50:13.645848+00:00",
     "date_precision": "day"
   },
   {
@@ -234,7 +248,7 @@
     "published_date": "2026-12-21T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-27T15:54:47.827144+00:00",
+    "fetched_at": "2026-12-28T19:50:13.645868+00:00",
     "date_precision": "day"
   }
 ]
