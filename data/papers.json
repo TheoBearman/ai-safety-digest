@@ -5,22 +5,10 @@
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-28T00:00:00+00:00",
+    "published_date": "2026-12-29T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-28T19:50:19.094106+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Breaking Through",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "In a joint collaboration between the Center for Security and Emerging Technology and Johns Hopkins Applied Physics Laboratory, this paper examines how the Pentagon can effectively scale the adoption of commercial software capabilities across the military. Building on the XVIII Airborne Corps’ successful fielding of the Maven Smart System (MSS), it explores the operational impact of AI-enabled data analysis and the lessons learned from its development, deployment, and broader adoption. The paper highlights the critical role of software acquisition in accelerating innovation and delivering advanced capabilities to military forces.",
-    "url": "https://cset.georgetown.edu/publication/breaking-through/",
-    "published_date": "2026-12-28T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-28T19:50:21.882812+00:00",
+    "fetched_at": "2026-12-29T16:59:03.974167+00:00",
     "date_precision": "month"
   },
   {
@@ -29,10 +17,10 @@
     "organization": "CSET",
     "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
     "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-28T00:00:00+00:00",
+    "published_date": "2026-12-29T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-28T19:50:21.883036+00:00",
+    "fetched_at": "2026-12-29T16:59:07.021475+00:00",
     "date_precision": "month"
   },
   {
@@ -41,11 +29,25 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-28T00:00:00+00:00",
+    "published_date": "2026-12-29T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-28T19:50:22.111702+00:00",
+    "fetched_at": "2026-12-29T16:59:07.168928+00:00",
     "date_precision": "month"
+  },
+  {
+    "title": "Ode to a Wedding",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+    "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+    "published_date": "2026-12-27T18:14:08+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-29T16:59:00.996355+00:00",
+    "date_precision": "day"
   },
   {
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -56,7 +58,35 @@
     "published_date": "2026-12-27T14:50:31.082052+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-28T19:50:19.518831+00:00",
+    "fetched_at": "2026-12-29T16:59:04.578829+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "METR at Anthropic: The Misalignment Report",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "published_date": "2026-12-26T17:48:47+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-29T16:59:00.996372+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "How Not To Torture Minds",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before Christmas.",
+    "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+    "published_date": "2026-12-23T22:02:59+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-29T16:59:00.996407+00:00",
     "date_precision": "day"
   },
   {
@@ -70,7 +100,7 @@
     "published_date": "2026-12-23T18:58:09.731000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-28T19:50:25.103470+00:00",
+    "fetched_at": "2026-12-29T16:59:10.503995+00:00",
     "date_precision": "day"
   },
   {
@@ -84,7 +114,7 @@
     "published_date": "2026-12-23T03:38:42+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-28T19:50:15.421510+00:00",
+    "fetched_at": "2026-12-29T16:58:58.583466+00:00",
     "date_precision": "day"
   },
   {
@@ -98,7 +128,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-28T19:50:14.067536+00:00",
+    "fetched_at": "2026-12-29T16:58:57.680899+00:00",
     "date_precision": "day"
   },
   {
@@ -112,7 +142,21 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-28T19:50:14.953393+00:00",
+    "fetched_at": "2026-12-29T16:58:58.187135+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+    "published_date": "2026-12-22T21:29:01+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2026-12-29T16:59:00.996419+00:00",
     "date_precision": "day"
   },
   {
@@ -126,7 +170,7 @@
     "published_date": "2026-12-22T14:02:46+00:00",
     "source_type": "rss",
     "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-28T19:50:12.676872+00:00",
+    "fetched_at": "2026-12-29T16:58:56.319973+00:00",
     "date_precision": "day"
   },
   {
@@ -140,7 +184,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-28T19:50:16.941290+00:00",
+    "fetched_at": "2026-12-29T16:59:00.502691+00:00",
     "date_precision": "day"
   },
   {
@@ -154,7 +198,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-28T19:50:16.945168+00:00",
+    "fetched_at": "2026-12-29T16:59:00.507775+00:00",
     "date_precision": "day"
   },
   {
@@ -168,7 +212,7 @@
     "published_date": "2026-12-22T08:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-28T19:50:16.945229+00:00",
+    "fetched_at": "2026-12-29T16:59:00.507855+00:00",
     "date_precision": "day"
   },
   {
@@ -180,7 +224,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-28T19:50:19.931270+00:00",
+    "fetched_at": "2026-12-29T16:59:04.984930+00:00",
     "date_precision": "day"
   },
   {
@@ -192,63 +236,7 @@
     "published_date": "2026-12-22T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-28T19:50:21.676200+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "The next generation of game development",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "url": "https://openai.com/index/next-generation-game-development",
-    "published_date": "2026-12-21T05:44:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-28T19:50:14.067641+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Updating Claude’s constitution",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "Research from Anthropic titled 'Updating Claude’s constitution'. Published 2026-12-21. Authors: Anthropic News.",
-    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-    "published_date": "2026-12-21T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-28T19:50:13.645827+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Piloting a speed limit on AI self-improvement",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.",
-    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-    "published_date": "2026-12-21T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-28T19:50:13.645848+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "authors": [
-      "Anthropic News"
-    ],
-    "organization": "Anthropic",
-    "abstract": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "published_date": "2026-12-21T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "fetched_at": "2026-12-28T19:50:13.645868+00:00",
+    "fetched_at": "2026-12-29T16:59:06.897611+00:00",
     "date_precision": "day"
   }
 ]
