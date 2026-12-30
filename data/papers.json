@@ -1,26 +1,28 @@
 [
   {
+    "title": "“Could Chinese IP theft destroy the US AI lead?” by James Lucassen, Buck Shlegeris",
+    "authors": [
+      "Redwood Research Blog"
+    ],
+    "organization": "Redwood Research",
+    "abstract": "US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that China can simply steal US AI model weights, which are currently poorly secured. This has inspired substantial effort on improving model weight security. But that might not be enough. As many have noted, even if model weights themselves are secure, Chinese AI projects might be able to catch up quickly just by stealing US developers’ intellectual property. By IP we mean everything a developer uses to train frontier models other than the weights themselves, such as code, data pipelines, and research insights (often called “algorithmic secrets”). Google's announcement today of a Gemini security breach makes this scenario feel particularly plausible.",
+    "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+    "published_date": "2026-12-30T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://feeds.type3.audio/redwood-research.rss",
+    "fetched_at": "2026-12-30T16:51:04.612997+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Pretraining data can play a large role in misalignment",
     "authors": [],
     "organization": "Anthropic",
     "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-29T00:00:00+00:00",
+    "published_date": "2026-12-30T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-29T16:59:03.974167+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Option Development",
-    "authors": [],
-    "organization": "CSET",
-    "abstract": "The nation’s most senior commanders carry out responsibilities with strategic implications, guided by the official U.S. military Joint Planning Process which takes roughly six months, but in a crisis, the timeline for decision-making may run only hours. This report explores whether and how AI-enabled decision support systems could help prepare and evaluate military plans, by matching known limitations to experimental, deployed, and/or hypothetical AI-DSS applications. The evaluation of use cases reveals the potential benefits of AI-DSS in operational planning, as well as the risks they pose relative to the current state of military planning.",
-    "url": "https://cset.georgetown.edu/publication/option-development/",
-    "published_date": "2026-12-29T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://cset.georgetown.edu/publications/",
-    "fetched_at": "2026-12-29T16:59:07.021475+00:00",
+    "fetched_at": "2026-12-30T16:51:10.983038+00:00",
     "date_precision": "month"
   },
   {
@@ -29,25 +31,11 @@
     "organization": "GovAI",
     "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
     "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-29T00:00:00+00:00",
+    "published_date": "2026-12-30T00:00:00+00:00",
     "source_type": "scrape",
     "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-29T16:59:07.168928+00:00",
+    "fetched_at": "2026-12-30T16:51:14.775992+00:00",
     "date_precision": "month"
-  },
-  {
-    "title": "Ode to a Wedding",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
-    "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
-    "published_date": "2026-12-27T18:14:08+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-29T16:59:00.996355+00:00",
-    "date_precision": "day"
   },
   {
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -58,35 +46,7 @@
     "published_date": "2026-12-27T14:50:31.082052+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-29T16:59:04.578829+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "METR at Anthropic: The Misalignment Report",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
-    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-    "published_date": "2026-12-26T17:48:47+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-29T16:59:00.996372+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "How Not To Torture Minds",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before Christmas.",
-    "url": "https://thezvi.substack.com/p/how-not-to-torture-minds",
-    "published_date": "2026-12-23T22:02:59+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-29T16:59:00.996407+00:00",
+    "fetched_at": "2026-12-30T16:51:11.538500+00:00",
     "date_precision": "day"
   },
   {
@@ -100,7 +60,7 @@
     "published_date": "2026-12-23T18:58:09.731000+00:00",
     "source_type": "rss",
     "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-29T16:59:10.503995+00:00",
+    "fetched_at": "2026-12-30T16:51:17.704558+00:00",
     "date_precision": "day"
   },
   {
@@ -114,7 +74,21 @@
     "published_date": "2026-12-23T03:38:42+00:00",
     "source_type": "rss",
     "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-29T16:58:58.583466+00:00",
+    "fetched_at": "2026-12-30T16:51:05.281501+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+    "authors": [
+      "Tim Hua"
+    ],
+    "organization": "Alignment Forum",
+    "abstract": "Authors: David Rein ,&nbsp; Asa Cooper Stickland , and&nbsp; Hjalmar Wijk Primary assessment window: &nbsp; Mid-October – early December Scope: &nbsp; Anthropic agreed to a scope broader than the full scope of our&nbsp; monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: &nbsp; Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: &nbsp; Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ).",
+    "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+    "published_date": "2026-12-23T00:45:09+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.alignmentforum.org/feed.xml",
+    "fetched_at": "2026-12-30T16:51:05.281671+00:00",
     "date_precision": "day"
   },
   {
@@ -128,7 +102,7 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-29T16:58:57.680899+00:00",
+    "fetched_at": "2026-12-30T16:51:03.901730+00:00",
     "date_precision": "day"
   },
   {
@@ -142,101 +116,19 @@
     "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-29T16:58:58.187135+00:00",
+    "fetched_at": "2026-12-30T16:51:04.613101+00:00",
     "date_precision": "day"
   },
   {
-    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
-    "authors": [
-      "Zvi Mowshowitz"
-    ],
-    "organization": "Zvi Mowshowitz",
-    "abstract": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
-    "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
-    "published_date": "2026-12-22T21:29:01+00:00",
-    "source_type": "rss",
-    "source_url": "https://thezvi.substack.com/feed",
-    "fetched_at": "2026-12-29T16:59:00.996419+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Bringing real-time security oversight to AI agents",
-    "authors": [
-      "Google DeepMind News"
-    ],
-    "organization": "Google DeepMind",
-    "abstract": "Google DeepMind shares an early assessment of its built-in security oversight agentâcombining AI reasoning, code-based rules, and Google security tools.",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "published_date": "2026-12-22T14:02:46+00:00",
-    "source_type": "rss",
-    "source_url": "https://deepmind.google/blog/rss.xml",
-    "fetched_at": "2026-12-29T16:58:56.319973+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Executive summary Overview Between October 8 and December 11, 2026, two METR 1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "published_date": "2026-12-22T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-29T16:59:00.502691+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations ( details ). Redaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ). Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models.",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-    "published_date": "2026-12-22T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-29T16:59:00.507775+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Summary of METR's review of evidence regarding Amazon Ergo",
-    "authors": [
-      "METR"
-    ],
-    "organization": "METR",
-    "abstract": "Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information. As part of a light touch, experimental engagement, Amazon provided METR with the following information relevant to loss-of-control risks from their new model, Amazon Ergo: Scores on some capability benchmarks from Amazon Ergo and other public models; Responses to a questionnaire about Amazon Ergo’s capabilities, alignment, and control factors. See Appendix A for the full set of questions. Based on a review limited to this evidence, as well as background information about trends in AI capabilities and control factors, METR believes that the loss-of-control risks posed by Amazon Ergo are unlikely to be greater than those posed by the most capable frontier models that are publicly available.",
-    "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
-    "published_date": "2026-12-22T08:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://metr.org/feed.xml",
-    "fetched_at": "2026-12-29T16:59:00.507855+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Featuredposts",
+    "title": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio",
     "authors": [],
-    "organization": "Apollo Research",
-    "abstract": "highlights Credible embedded evaluations need access, disclosure and meta-transparency. We propose default terms for each, and compare our OpenAI pilot against them. Our program for embedded evaluations: training run, evaluation and oversight assessments inside frontier AI developers, and how we reorganized Apollo Research to support them. Six claims for testing whether AI monitors would catch a rogue internal deployment at frontier labs: coverage, capability, trust, disclosure and what’s next.",
-    "url": "https://www.apolloresearch.ai/blog/embedded-evaluations-developer-trust",
-    "published_date": "2026-12-22T00:00:00+00:00",
+    "organization": "MATS",
+    "abstract": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio Whether AI favors attackers or defenders in cybersecurity has been debated for a long time. We measure how much our AI attackers spend per confirmed breach after an AI defender has spent a given amount securing the application. We test both AI-built and open-source applications of different sizes. Over 4 rounds, defense lowers the share of successful attacks from 23-33% to 2-7% for $0.43-$14.35 per application, and the first round produces the largest drop. After 4 rounds, attackers using our default prompt spend $4-$57 per confirmed breach for every $1 spent defending an application. A narrow focus on one type of weakness, however, lets attackers find more bugs and can bring the cost per breach below the cost of defense. Attackers still breached every open-source application we tested after 4 rounds of defense by each defender.",
+    "url": "https://www.matsprogram.org/research/can-ai-build-what-ai-can-t-break-measuring-the-offense-defense-cost-ratio",
+    "published_date": "2026-12-23T00:00:00+00:00",
     "source_type": "scrape",
-    "source_url": "https://www.apolloresearch.ai/blog",
-    "fetched_at": "2026-12-29T16:59:04.984930+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications",
-    "authors": [],
-    "organization": "RAND",
-    "abstract": "Research Dec 22, 2026 The authors consider the state of the art and near-term and far-term potential of brain-computer interface (BCI) technology for the U.S. Department of War and make recommendations on investment priorities regarding BCI technology.",
-    "url": "https://www.rand.org/pubs/research_reports/RRA3874-1.html",
-    "published_date": "2026-12-22T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.rand.org/topics/artificial-intelligence.html",
-    "fetched_at": "2026-12-29T16:59:06.897611+00:00",
+    "source_url": "https://www.matsprogram.org/research",
+    "fetched_at": "2026-12-30T16:51:16.451943+00:00",
     "date_precision": "day"
   }
 ]
