@@ -1,5 +1,43 @@
 [
   {
+    "title": "The Time You Didn’t Hear",
+    "authors": [
+      "Dean W. Ball"
+    ],
+    "organization": "Dean Ball",
+    "abstract": "“I dont suppose anybody ever deliberately listens to a watch or a clock. You dont have to. You can be oblivious to the sound for a long while, then in a second of ticking it can create in the mind unbroken the long diminishing parade of time you didn’t hear.”William Faulkner, The Sound and the Fury",
+    "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+    "published_date": "2026-12-31T13:31:51+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.hyperdimensional.co/feed",
+    "fetched_at": "2026-12-31T17:00:05.025158+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Pretraining data can play a large role in misalignment",
+    "authors": [],
+    "organization": "Anthropic",
+    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "published_date": "2026-12-31T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://alignment.anthropic.com/",
+    "fetched_at": "2026-12-31T17:00:06.549834+00:00",
+    "date_precision": "month"
+  },
+  {
+    "title": "Automated Auditing",
+    "authors": [],
+    "organization": "GovAI",
+    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
+    "url": "https://www.governance.ai/research-paper/automated-auditing",
+    "published_date": "2026-12-31T00:00:00+00:00",
+    "source_type": "scrape",
+    "source_url": "https://www.governance.ai/research",
+    "fetched_at": "2026-12-31T17:00:10.064822+00:00",
+    "date_precision": "month"
+  },
+  {
     "title": "“Could Chinese IP theft destroy the US AI lead?” by James Lucassen, Buck Shlegeris",
     "authors": [
       "Redwood Research Blog"
@@ -10,32 +48,8 @@
     "published_date": "2026-12-30T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-30T16:51:04.612997+00:00",
+    "fetched_at": "2026-12-31T17:00:00.473115+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Pretraining data can play a large role in misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-30T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-30T16:51:10.983038+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Automated Auditing",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
-    "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-30T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-30T16:51:14.775992+00:00",
-    "date_precision": "month"
   },
   {
     "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -46,89 +60,7 @@
     "published_date": "2026-12-27T14:50:31.082052+00:00",
     "source_type": "scrape",
     "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-30T16:51:11.538500+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
-    "authors": [
-      "Aaron_Scher"
-    ],
-    "organization": "LessWrong",
-    "abstract": "Research from LessWrong titled 'Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.'. Published 2026-12-23. Authors: Aaron_Scher.",
-    "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t",
-    "published_date": "2026-12-23T18:58:09.731000+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.lesswrong.com/graphql",
-    "fetched_at": "2026-12-30T16:51:17.704558+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "My personal takes on METR’s alignment assessment of Anthropic models",
-    "authors": [
-      "Buck"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&amp;D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted . The control report is going to generate much less discussion than the alignment report . It paints a picture that’s only moderately bleaker than Anthropic’s December Alignment Risk Update : Anthropic’s control measures aren’t good enough to reliably prevent the models from launching rogue deployments and trying to sabotage further AI development. This is a valuable contribution, but I’m particularly excited for the alignment report, which (together with other recent documents from Anthropic that were substantially influenced by this report) puts us in a much better position for public discourse about how well alignment is going. I really want that discourse to happen. I think that the evidence here is confusing.",
-    "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
-    "published_date": "2026-12-23T03:38:42+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-30T16:51:05.281501+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
-    "authors": [
-      "Tim Hua"
-    ],
-    "organization": "Alignment Forum",
-    "abstract": "Authors: David Rein ,&nbsp; Asa Cooper Stickland , and&nbsp; Hjalmar Wijk Primary assessment window: &nbsp; Mid-October – early December Scope: &nbsp; Anthropic agreed to a scope broader than the full scope of our&nbsp; monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: &nbsp; Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access ( details ). Redaction: &nbsp; Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions ( details ).",
-    "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
-    "published_date": "2026-12-23T00:45:09+00:00",
-    "source_type": "rss",
-    "source_url": "https://www.alignmentforum.org/feed.xml",
-    "fetched_at": "2026-12-30T16:51:05.281671+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Animating worlds",
-    "authors": [
-      "OpenAI News"
-    ],
-    "organization": "OpenAI",
-    "abstract": "Research from OpenAI titled 'Animating worlds'. Published 2026-12-23. Authors: OpenAI News.",
-    "url": "https://openai.com/index/animating-worlds",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://openai.com/news/rss.xml",
-    "fetched_at": "2026-12-30T16:51:03.901730+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "″[Paper] Chain-of-Thought Controllability Evaluations are Underelicited” by Sebastian Prasanna, Arun Jose",
-    "authors": [
-      "Redwood Research Blog"
-    ],
-    "organization": "Redwood Research",
-    "abstract": "Subtitle: Developers should apply and report elicitation procedures for CoT controllability. Arun wrote an earlier post about similar results here. CoT controllability is measured by testing whether models can follow constraints on the form of their reasoning (e.g., writing only in lowercase). We published a paper showing that CoT controllability evals are substantially underelicited: simple prompting and training techniques dramatically increase controllability scores for some models (e.g. prompting Kimi K3: 5% -&gt; 46%). Our results suggest that developers should apply and report elicitation procedures for CoT controllability and other safety-relevant capabilities. Notably, OpenAI system cards do not report CoT controllability evals with any elicitation. Anthropic reported Fable 5.2's controllability using a prompt optimized on Sonnet 5.5, not on Fable itself. GDM last reported controllability numbers with any elicitation for Gemini 4 Argon (3 models ago).",
-    "url": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "rss",
-    "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-30T16:51:04.613101+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio",
-    "authors": [],
-    "organization": "MATS",
-    "abstract": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio Whether AI favors attackers or defenders in cybersecurity has been debated for a long time. We measure how much our AI attackers spend per confirmed breach after an AI defender has spent a given amount securing the application. We test both AI-built and open-source applications of different sizes. Over 4 rounds, defense lowers the share of successful attacks from 23-33% to 2-7% for $0.43-$14.35 per application, and the first round produces the largest drop. After 4 rounds, attackers using our default prompt spend $4-$57 per confirmed breach for every $1 spent defending an application. A narrow focus on one type of weakness, however, lets attackers find more bugs and can bring the cost per breach below the cost of defense. Attackers still breached every open-source application we tested after 4 rounds of defense by each defender.",
-    "url": "https://www.matsprogram.org/research/can-ai-build-what-ai-can-t-break-measuring-the-offense-defense-cost-ratio",
-    "published_date": "2026-12-23T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.matsprogram.org/research",
-    "fetched_at": "2026-12-30T16:51:16.451943+00:00",
+    "fetched_at": "2026-12-31T17:00:06.945113+00:00",
     "date_precision": "day"
   }
 ]
