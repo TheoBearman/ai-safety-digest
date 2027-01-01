@@ -1,5 +1,19 @@
 [
   {
+    "title": "Scoring my 2026 AI forecasts",
+    "authors": [
+      "Ajeya Cotra"
+    ],
+    "organization": "Ajeya Cotra",
+    "abstract": "On January 14th 2026, I made predictions about AI capabilities in 2026. I revisited these predictions twice already, in March and August, both times to chronicle how badly I had underestimated the pace of progress. In this post, I’ll give my final judgments on these 2026 forecasts. In a later post, I’ll try to offer tentative forecasts for 2027.",
+    "url": "https://www.planned-obsolescence.org/p/scoring-my-2026-ai-forecasts",
+    "published_date": "2027-01-01T15:01:36+00:00",
+    "source_type": "rss",
+    "source_url": "https://www.planned-obsolescence.org/feed",
+    "fetched_at": "2027-01-01T17:09:07.686805+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "The Time You Didn’t Hear",
     "authors": [
       "Dean W. Ball"
@@ -10,32 +24,8 @@
     "published_date": "2026-12-31T13:31:51+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2026-12-31T17:00:05.025158+00:00",
+    "fetched_at": "2027-01-01T17:09:07.303489+00:00",
     "date_precision": "day"
-  },
-  {
-    "title": "Pretraining data can play a large role in misalignment",
-    "authors": [],
-    "organization": "Anthropic",
-    "abstract": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-    "published_date": "2026-12-31T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://alignment.anthropic.com/",
-    "fetched_at": "2026-12-31T17:00:06.549834+00:00",
-    "date_precision": "month"
-  },
-  {
-    "title": "Automated Auditing",
-    "authors": [],
-    "organization": "GovAI",
-    "abstract": "How to expand independent oversight of frontier AI companies. When and how general-purpose AI could enable autonomous drones to operate in contested environments. The choices California makes while implementing its frontier AI law have ramifications for AI governance in the United States and around the world. A software-driven intelligence explosion is plausible but uncertain. Recommendations to strengthen how developers of advanced AI models assess, mitigate, and report biological risks under the EU AI Act. An intelligence explosion would compress years of progress into months and create urgent challenges for oversight, control, and governance. Embedded assessments can enable deeper and more flexible assessments of risks that depend on internal systems and practices. How to ensure AI safety incidents are identified, investigated, and used to improve safety across the industry. Developers rely on model-level, deployment-level, and governance-level interventions to address extreme misuse risks.",
-    "url": "https://www.governance.ai/research-paper/automated-auditing",
-    "published_date": "2026-12-31T00:00:00+00:00",
-    "source_type": "scrape",
-    "source_url": "https://www.governance.ai/research",
-    "fetched_at": "2026-12-31T17:00:10.064822+00:00",
-    "date_precision": "month"
   },
   {
     "title": "“Could Chinese IP theft destroy the US AI lead?” by James Lucassen, Buck Shlegeris",
@@ -48,19 +38,7 @@
     "published_date": "2026-12-30T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2026-12-31T17:00:00.473115+00:00",
-    "date_precision": "day"
-  },
-  {
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "authors": [],
-    "organization": "Google DeepMind",
-    "abstract": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in cryptanalysis, the field studying attacks on cryptographic schemes, shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer. In particular, the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography.",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "published_date": "2026-12-27T14:50:31.082052+00:00",
-    "source_type": "scrape",
-    "source_url": "https://deepmind.google/discover/blog/?category=responsible-development-and-safety",
-    "fetched_at": "2026-12-31T17:00:06.945113+00:00",
+    "fetched_at": "2027-01-01T17:09:03.872596+00:00",
     "date_precision": "day"
   }
 ]
