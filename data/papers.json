@@ -1,5 +1,19 @@
 [
   {
+    "title": "“My AI bingo card for 2027” by Buck Shlegeris",
+    "authors": [
+      "Redwood Research Blog"
+    ],
+    "organization": "Redwood Research",
+    "abstract": "A lot of crazy stuff happened in AI in 2026, and I didn’t see much of it coming. I was surprised when the US government forced Anthropic to take down Claude Fable 5 and Mythos 5. I was surprised when about 700 OpenAI agents joined an attack on Hugging Face. And I was surprised when more than half of the 100 most-studied open problems in mathematics were reported solved in roughly six months. If you just want to prove theorems, and Terence Tao was willing to work for you for the price of enough food to keep him going, it's not clear you’d rather spend the money on him than on more Claude tokens. I felt embarrassed by my surprise at many of these events. It's important for my job to know what's going to happen in AI.",
+    "url": "https://blog.redwoodresearch.org/p/my-ai-bingo-card-for-2027",
+    "published_date": "2027-01-02T00:00:00+00:00",
+    "source_type": "rss",
+    "source_url": "https://feeds.type3.audio/redwood-research.rss",
+    "fetched_at": "2027-01-02T15:59:39.867172+00:00",
+    "date_precision": "day"
+  },
+  {
     "title": "Scoring my 2026 AI forecasts",
     "authors": [
       "Ajeya Cotra"
@@ -10,7 +24,7 @@
     "published_date": "2027-01-01T15:01:36+00:00",
     "source_type": "rss",
     "source_url": "https://www.planned-obsolescence.org/feed",
-    "fetched_at": "2027-01-01T17:09:07.686805+00:00",
+    "fetched_at": "2027-01-02T15:59:44.082613+00:00",
     "date_precision": "day"
   },
   {
@@ -24,7 +38,21 @@
     "published_date": "2026-12-31T13:31:51+00:00",
     "source_type": "rss",
     "source_url": "https://www.hyperdimensional.co/feed",
-    "fetched_at": "2027-01-01T17:09:07.303489+00:00",
+    "fetched_at": "2027-01-02T15:59:43.384398+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Anthropic and Alignment",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+    "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+    "published_date": "2026-12-30T16:40:53+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2027-01-02T15:59:42.595492+00:00",
     "date_precision": "day"
   },
   {
@@ -38,7 +66,35 @@
     "published_date": "2026-12-30T00:00:00+00:00",
     "source_type": "rss",
     "source_url": "https://feeds.type3.audio/redwood-research.rss",
-    "fetched_at": "2027-01-01T17:09:03.872596+00:00",
+    "fetched_at": "2027-01-02T15:59:39.867227+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "Ode to a Wedding",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+    "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+    "published_date": "2026-12-27T18:14:08+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2027-01-02T15:59:42.595530+00:00",
+    "date_precision": "day"
+  },
+  {
+    "title": "METR at Anthropic: The Misalignment Report",
+    "authors": [
+      "Zvi Mowshowitz"
+    ],
+    "organization": "Zvi Mowshowitz",
+    "abstract": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+    "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "published_date": "2026-12-26T17:48:47+00:00",
+    "source_type": "rss",
+    "source_url": "https://thezvi.substack.com/feed",
+    "fetched_at": "2027-01-02T15:59:42.595542+00:00",
     "date_precision": "day"
   }
 ]
